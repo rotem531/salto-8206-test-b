@@ -1,0 +1,8 @@
+envs {
+  envsCloud = [
+    {
+      uuid = "fde9d8da-10eb-489e-a360-16d58fc20587"
+      folderName = "salesforce-2"
+    },
+  ]
+}
