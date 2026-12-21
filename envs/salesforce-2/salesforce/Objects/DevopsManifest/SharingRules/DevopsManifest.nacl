@@ -1,0 +1,7 @@
+salesforce.SharingRules DevopsManifest {
+  fullName = "DevopsManifest"
+  _parent = [
+    salesforce.DevopsManifest,
+  ]
+  _alias = "DevopsManifest"
+}

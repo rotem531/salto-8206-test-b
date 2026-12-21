@@ -1,0 +1,92 @@
+type salesforce.ApptBundlePropagatePolicy {
+  salesforce.Unknown AdditionalConstantValue {
+    apiName = "ApptBundlePropagatePolicy.AdditionalConstantValue"
+    inlineHelpText = "Enter another constant value that’s added to the bundle members."
+  }
+  salesforce.Unknown BundleFieldName {
+    apiName = "ApptBundlePropagatePolicy.BundleFieldName"
+    inlineHelpText = "Select a bundle service appointment field. The value is added to the bundle member service appointments."
+  }
+  salesforce.Unknown BundleMemberFieldName {
+    apiName = "ApptBundlePropagatePolicy.BundleMemberFieldName"
+    inlineHelpText = "Select a bundle member service appointment field. The value is pulled from the bundle service appointment."
+  }
+  salesforce.MasterDetail BundlePolicyId {
+    apiName = "ApptBundlePropagatePolicy.BundlePolicyId"
+    label = "Appointment Bundle Policy ID"
+    _required = true
+    relationshipName = "BundlePolicy"
+  }
+  salesforce.Unknown ConstantValue {
+    apiName = "ApptBundlePropagatePolicy.ConstantValue"
+    inlineHelpText = "Enter the constant value that’s added to the bundle members."
+  }
+  salesforce.Unknown DateValue {
+    apiName = "ApptBundlePropagatePolicy.DateValue"
+    inlineHelpText = "__MISSING LABEL__ PropertyFile - val DateValuePropagateTooltip not found in section AppointmentBundleTooltipText"
+  }
+  salesforce.Text Name {
+    apiName = "ApptBundlePropagatePolicy.Name"
+    inlineHelpText = "Enter a unique name."
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown ShouldAddConstantValue {
+    apiName = "ApptBundlePropagatePolicy.ShouldAddConstantValue"
+    inlineHelpText = "Add a constant value to the bundle member service appointments."
+  }
+  salesforce.Unknown ShouldUpdateOnAdd {
+    apiName = "ApptBundlePropagatePolicy.ShouldUpdateOnAdd"
+    inlineHelpText = "Update the bundle member service appointment fields when they’re added to the bundle."
+  }
+  salesforce.Unknown ShouldUpdateOnRemove {
+    apiName = "ApptBundlePropagatePolicy.ShouldUpdateOnRemove"
+    inlineHelpText = "Update the bundle member service appointment fields when they’re removed from the bundle."
+  }
+  salesforce.Unknown ShouldUpdateOnUnbundle {
+    apiName = "ApptBundlePropagatePolicy.ShouldUpdateOnUnbundle"
+    inlineHelpText = "Update the bundle member service appointment fields when the bundle is unbundled."
+  }
+  serviceid Id {
+    apiName = "ApptBundlePropagatePolicy.Id"
+    label = "Appointment Bundle Propagation Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApptBundlePropagatePolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApptBundlePropagatePolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApptBundlePropagatePolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApptBundlePropagatePolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApptBundlePropagatePolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApptBundlePropagatePolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

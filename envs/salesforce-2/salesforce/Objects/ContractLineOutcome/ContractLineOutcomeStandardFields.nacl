@@ -1,0 +1,130 @@
+type salesforce.ContractLineOutcome {
+  salesforce.Picklist CalculationMethod {
+    apiName = "ContractLineOutcome.CalculationMethod"
+    inlineHelpText = '''
+Select Average or As Captured to calculate the contract line outcome. 
+
+            Average calculates the final outcome value based on the average of all data captured to date. 
+
+            As Captured considers the asset’s current data at the time of the compliance check.
+'''
+    label = "Calculation Method"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist CaptureFrequency {
+    apiName = "ContractLineOutcome.CaptureFrequency"
+    label = "Capture Frequency"
+    _required = true
+    restricted = true
+  }
+  salesforce.Picklist ComplianceStatus {
+    apiName = "ContractLineOutcome.ComplianceStatus"
+    inlineHelpText = '''
+Select a status:
+
+            Compliant–The outcome is compliant with the contract. 
+
+            Not Compliant–The outcome isn’t compliant with the contract. 
+
+            Not Available–The outcome’s compliance information isn’t available yet. 
+
+            Invalid–The outcome isn’t valid because the option selected for the Criteria Field of the recordset filter criteria was deleted. To restart the calculation, create a new contract line outcome.
+'''
+    label = "Compliance Status"
+    restricted = true
+  }
+  salesforce.Lookup ContractLineItemId {
+    apiName = "ContractLineOutcome.ContractLineItemId"
+    label = "Contract Line Item ID"
+    _required = true
+    relationshipName = "ContractLineItem"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ContractLineOutcome.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.DateTime EndDate {
+    apiName = "ContractLineOutcome.EndDate"
+    label = "End Date"
+    _required = true
+  }
+  salesforce.Text Name {
+    apiName = "ContractLineOutcome.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime NextDataCaptureDate {
+    apiName = "ContractLineOutcome.NextDataCaptureDate"
+    inlineHelpText = '''
+The date of the next data capture 
+
+            and compliance check based on the capture frequency.
+'''
+    label = "Next Data Capture Date"
+  }
+  salesforce.Lookup RecordsetFilterCriteriaId {
+    apiName = "ContractLineOutcome.RecordsetFilterCriteriaId"
+    label = "Recordset Filter Criteria ID"
+    relationshipName = "RecordsetFilterCriteria"
+  }
+  salesforce.Lookup ServiceContractId {
+    apiName = "ContractLineOutcome.ServiceContractId"
+    label = "Service Contract ID"
+    relationshipName = "ServiceContract"
+  }
+  salesforce.DateTime StartDate {
+    apiName = "ContractLineOutcome.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "ContractLineOutcome.Id"
+    label = "Contract Line Outcome ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ContractLineOutcome.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractLineOutcome.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractLineOutcome.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractLineOutcome.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractLineOutcome.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractLineOutcome.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractLineOutcome.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

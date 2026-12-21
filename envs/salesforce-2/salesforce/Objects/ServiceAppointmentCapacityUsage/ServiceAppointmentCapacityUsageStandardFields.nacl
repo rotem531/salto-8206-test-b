@@ -1,0 +1,70 @@
+type salesforce.ServiceAppointmentCapacityUsage {
+  salesforce.Number EstimatedUsageInMinutes {
+    apiName = "ServiceAppointmentCapacityUsage.EstimatedUsageInMinutes"
+    label = "Estimated Usage (Minutes)"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.MasterDetail ServiceAppointmentId {
+    apiName = "ServiceAppointmentCapacityUsage.ServiceAppointmentId"
+    label = "Service Appointment ID"
+    _required = true
+    relationshipName = "ServiceAppointment"
+  }
+  salesforce.Date UsageDate {
+    apiName = "ServiceAppointmentCapacityUsage.UsageDate"
+    label = "Usage Date"
+  }
+  serviceid Id {
+    apiName = "ServiceAppointmentCapacityUsage.Id"
+    label = "Service Appointment Capacity Usage ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ServiceAppointmentCapacityUsage.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ServiceAppointmentCapacityUsageAutonumber {
+    apiName = "ServiceAppointmentCapacityUsage.ServiceAppointmentCapacityUsageAutonumber"
+    label = "Service Appointment Capacity Usage Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ServiceAppointmentCapacityUsage.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ServiceAppointmentCapacityUsage.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ServiceAppointmentCapacityUsage.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ServiceAppointmentCapacityUsage.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ServiceAppointmentCapacityUsage.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text WorkCapacityUsage {
+    apiName = "ServiceAppointmentCapacityUsage.WorkCapacityUsage"
+    label = "Work Capacity Usage"
+    length = 50
+    unique = false
+    caseSensitive = false
+  }
+}

@@ -1,0 +1,128 @@
+type salesforce.ApptBundlePolicy {
+  salesforce.Picklist BundleEndTimeFieldName {
+    apiName = "ApptBundlePolicy.BundleEndTimeFieldName"
+    inlineHelpText = "Select the bundle service appointment field used for the bundle’s end time."
+    label = "Bundle End Time Field Name"
+    restricted = true
+  }
+  salesforce.Picklist BundleStartTimeFieldName {
+    apiName = "ApptBundlePolicy.BundleStartTimeFieldName"
+    inlineHelpText = "Select the bundle service appointment field used for the bundle’s start time."
+    label = "Bundle Start Time Field Name"
+    restricted = true
+  }
+  salesforce.Checkbox CanAllowSchleDepndInBundle {
+    apiName = "ApptBundlePolicy.CanAllowSchleDepndInBundle"
+    inlineHelpText = "Allow bundling of service appointments with scheduling dependencies."
+    label = "Allow Scheduling Dependencies in Bundle"
+  }
+  salesforce.Number ConstantTimeValue {
+    apiName = "ApptBundlePolicy.ConstantTimeValue"
+    inlineHelpText = "Use this option only if Time Calculation by Bundle Duration Field is enabled. Enter the bundle’s total time as a constant value, in minutes."
+    label = "Constant Time Value"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup FilterCriteriaId {
+    apiName = "ApptBundlePolicy.FilterCriteriaId"
+    inlineHelpText = "Select the filter criteria used for the bundle members. Only service appointments that meet the criteria can be bundled."
+    label = "Recordset Filter Criteria ID"
+    relationshipName = "FilterCriteria"
+  }
+  salesforce.Checkbox IsAutomaticBundling {
+    apiName = "ApptBundlePolicy.IsAutomaticBundling"
+    inlineHelpText = "Make this policy available when automatic bundling is triggered by an automated process. You can have manual bundling and automatic bundling enabled at the same time."
+    label = "Automatic Bundling"
+  }
+  salesforce.Checkbox IsManualBundling {
+    apiName = "ApptBundlePolicy.IsManualBundling"
+    inlineHelpText = "Make this policy available when the dispatcher manually bundles service appointments in the dispatch console. You can have manual bundling and automatic bundling enabled at the same time."
+    label = "Manual Bundling"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsTimeCalcByBundleDurationFld {
+    apiName = "ApptBundlePolicy.IsTimeCalcByBundleDurationFld"
+    inlineHelpText = "Subtract the bundle’s start time from the bundle’s end time and compare it to the bundle’s Duration."
+    label = "Time Calculation by Bundle Duration Field"
+  }
+  salesforce.Number LimitAmountOfBundleMembers {
+    apiName = "ApptBundlePolicy.LimitAmountOfBundleMembers"
+    inlineHelpText = "Enter the maximum number of bundle members that can be included in a bundle, up to 200."
+    label = "Limit Amount of Bundle Members"
+    scale = 0
+    precision = 3
+    unique = false
+  }
+  salesforce.Number LimitDurationOfBundle {
+    apiName = "ApptBundlePolicy.LimitDurationOfBundle"
+    inlineHelpText = "Enter the maximum duration of a bundle, in minutes."
+    label = "Limit Duration of Bundle"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text Name {
+    apiName = "ApptBundlePolicy.Name"
+    inlineHelpText = "Enter a unique name."
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ApptBundlePolicy.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Number Priority {
+    apiName = "ApptBundlePolicy.Priority"
+    inlineHelpText = "Enter a policy priority number. Must be unique. When the bundle policies are evaluated with automatic bundling, the priority determines the order that the policies are applied."
+    label = "Priority"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = true
+  }
+  serviceid Id {
+    apiName = "ApptBundlePolicy.Id"
+    label = "Appointment Bundle Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApptBundlePolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApptBundlePolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApptBundlePolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApptBundlePolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApptBundlePolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApptBundlePolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

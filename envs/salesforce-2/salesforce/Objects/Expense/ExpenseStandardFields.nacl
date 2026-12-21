@@ -1,0 +1,126 @@
+type salesforce.Expense {
+  salesforce.Lookup AccountId {
+    apiName = "Expense.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Currency Amount {
+    apiName = "Expense.Amount"
+    label = "Amount"
+    _required = true
+    scale = 2
+    precision = 18
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Expense.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Percent Discount {
+    apiName = "Expense.Discount"
+    label = "Discount"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Date ExpenseEndDate {
+    apiName = "Expense.ExpenseEndDate"
+    label = "End Date"
+  }
+  salesforce.Date ExpenseStartDate {
+    apiName = "Expense.ExpenseStartDate"
+    label = "Start Date"
+  }
+  salesforce.Picklist ExpenseType {
+    apiName = "Expense.ExpenseType"
+    label = "Expense Type"
+    restricted = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Expense.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Number Quantity {
+    apiName = "Expense.Quantity"
+    label = "Quantity"
+    scale = 2
+    precision = 12
+    unique = false
+  }
+  salesforce.Summary Subtotal {
+    apiName = "Expense.Subtotal"
+    label = "Subtotal"
+  }
+  salesforce.Text Title {
+    apiName = "Expense.Title"
+    label = "Title"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Summary TotalPrice {
+    apiName = "Expense.TotalPrice"
+    label = "Total Price"
+  }
+  salesforce.Date TransactionDate {
+    apiName = "Expense.TransactionDate"
+    label = "Transaction Date"
+    _required = true
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "Expense.UnitPrice"
+    label = "Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup WorkOrderId {
+    apiName = "Expense.WorkOrderId"
+    label = "Work Order ID"
+    relationshipName = "WorkOrder"
+  }
+  serviceid Id {
+    apiName = "Expense.Id"
+    label = "Expense ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Expense.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ExpenseNumber {
+    apiName = "Expense.ExpenseNumber"
+    label = "Expense Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Expense.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Expense.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Expense.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Expense.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Expense.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

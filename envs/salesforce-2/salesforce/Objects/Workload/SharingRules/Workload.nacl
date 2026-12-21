@@ -1,0 +1,7 @@
+salesforce.SharingRules Workload {
+  fullName = "Workload"
+  _parent = [
+    salesforce.Workload,
+  ]
+  _alias = "Workload"
+}

@@ -1,0 +1,73 @@
+type salesforce.UnitOfMeasure {
+  salesforce.Unknown Description {
+    apiName = "UnitOfMeasure.Description"
+  }
+  salesforce.Text Name {
+    apiName = "UnitOfMeasure.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "UnitOfMeasure.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Type {
+    apiName = "UnitOfMeasure.Type"
+    inlineHelpText = "Type of measurement. For example, period, weight, or distance."
+    label = "Type"
+    _required = true
+  }
+  salesforce.Text UnitCode {
+    apiName = "UnitOfMeasure.UnitCode"
+    inlineHelpText = "Code for the unit of measure"
+    label = "Unit Code"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "UnitOfMeasure.Id"
+    label = "Unit of Measure ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "UnitOfMeasure.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "UnitOfMeasure.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "UnitOfMeasure.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "UnitOfMeasure.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "UnitOfMeasure.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "UnitOfMeasure.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

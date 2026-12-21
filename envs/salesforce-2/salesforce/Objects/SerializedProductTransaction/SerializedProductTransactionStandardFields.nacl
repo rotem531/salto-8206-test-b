@@ -1,0 +1,62 @@
+type salesforce.SerializedProductTransaction {
+  salesforce.Lookup RelatedRecordId {
+    apiName = "SerializedProductTransaction.RelatedRecordId"
+    label = "related record ID"
+    relationshipName = "RelatedRecord"
+  }
+  salesforce.MasterDetail SerializedProductId {
+    apiName = "SerializedProductTransaction.SerializedProductId"
+    label = "Serialized Product ID"
+    _required = true
+    relationshipName = "SerializedProduct"
+  }
+  salesforce.Picklist TransactionType {
+    apiName = "SerializedProductTransaction.TransactionType"
+    label = "Transaction Type"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "SerializedProductTransaction.Id"
+    label = "Serialized Product Transaction ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SerializedProductTransaction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "SerializedProductTransaction.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SerializedProductTransaction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SerializedProductTransaction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SerializedProductTransaction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SerializedProductTransaction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SerializedProductTransaction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

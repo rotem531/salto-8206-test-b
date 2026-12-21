@@ -1,0 +1,12 @@
+salesforce.EmailTemplate unfiled_public_partial_email_teplate_reut@zcduuu {
+  available = false
+  encodingKey = "UTF-8"
+  name = "partial email teplate reut"
+  style = "none"
+  subject = "bla blu"
+  type = "text"
+  uiType = "Aloha"
+  fullName = "unfiled$public/partial_email_teplate_reut"
+  content = file("salesforce/Records/EmailTemplate/unfiled$public/partial_email_teplate_reut/partial_email_teplate_reut.email")
+  _alias = "unfiled$public/partial_email_teplate_reut"
+}

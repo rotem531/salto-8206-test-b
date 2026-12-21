@@ -1,0 +1,23 @@
+type salesforce.PayPeriod {
+  salesforce.Unknown EndDate {
+    apiName = "PayPeriod.EndDate"
+  }
+  salesforce.Unknown ExternalId {
+    apiName = "PayPeriod.ExternalId"
+  }
+  salesforce.Unknown Name {
+    apiName = "PayPeriod.Name"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PayPeriod.OwnerId"
+  }
+  salesforce.Unknown PayDate {
+    apiName = "PayPeriod.PayDate"
+  }
+  salesforce.Lookup PayGroupId {
+    apiName = "PayPeriod.PayGroupId"
+  }
+  salesforce.Unknown StartDate {
+    apiName = "PayPeriod.StartDate"
+  }
+}

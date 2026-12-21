@@ -1,0 +1,5 @@
+salesforce.InstalledPackage SBQQ {
+  versionNumber = "260.2"
+  fullName = "SBQQ"
+  _alias = "SBQQ"
+}

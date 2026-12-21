@@ -1,0 +1,114 @@
+type salesforce.ApptBundleAggrPolicy {
+  salesforce.Picklist AggregationAction {
+    apiName = "ApptBundleAggrPolicy.AggregationAction"
+    inlineHelpText = "Select an action that can be used with the Bundle Field Name. For help, check the documentation."
+    label = "Aggregation Action"
+    restricted = true
+  }
+  salesforce.Picklist AggregationFieldType {
+    apiName = "ApptBundleAggrPolicy.AggregationFieldType"
+    inlineHelpText = "Select the bundle service appointment’s field type. The value is filled via the aggregation."
+    label = "Aggregation Field Type"
+    restricted = true
+  }
+  salesforce.Unknown AggregationOrder {
+    apiName = "ApptBundleAggrPolicy.AggregationOrder"
+    inlineHelpText = "Set the order to trigger the aggregation. For example, enter 1 to trigger this policy first."
+  }
+  salesforce.Picklist BundleFieldName {
+    apiName = "ApptBundleAggrPolicy.BundleFieldName"
+    inlineHelpText = "Select a bundle service appointment field. The value is pulled from the bundle member service appointment."
+    label = "Bundle’s Target Field"
+    restricted = true
+  }
+  salesforce.Unknown BundleMemberAddiFieldName {
+    apiName = "ApptBundleAggrPolicy.BundleMemberAddiFieldName"
+    inlineHelpText = "The additional source field comes from the bundle member service appointment. If you select the aggregation action Sum Based on Bundle Fields or Subtract Based on Bundle Fields, the additional source field comes from the bundle service appointment."
+  }
+  salesforce.Unknown BundleMemberFieldName {
+    apiName = "ApptBundleAggrPolicy.BundleMemberFieldName"
+    inlineHelpText = "The source field comes from the bundle member service appointment. If you select the aggregation action Sum Based on Bundle Fields or Subtract Based on Bundle Fields, the source field comes from the bundle service appointment."
+  }
+  salesforce.MasterDetail BundlePolicyId {
+    apiName = "ApptBundleAggrPolicy.BundlePolicyId"
+    label = "Appointment Bundle Policy ID"
+    _required = true
+    relationshipName = "BundlePolicy"
+  }
+  salesforce.Unknown ConstantValue {
+    apiName = "ApptBundleAggrPolicy.ConstantValue"
+  }
+  salesforce.Unknown DateValue {
+    apiName = "ApptBundleAggrPolicy.DateValue"
+    inlineHelpText = "Applies only if date aggregations require a constant date value."
+  }
+  salesforce.Unknown DoesAllowDuplicateStrings {
+    apiName = "ApptBundleAggrPolicy.DoesAllowDuplicateStrings"
+    inlineHelpText = "Valid only if Sum Based on Bundle Members is selected for the Aggregation Action."
+  }
+  salesforce.Unknown DownscaleSortDirection {
+    apiName = "ApptBundleAggrPolicy.DownscaleSortDirection"
+    inlineHelpText = "Applies only if the Set Downscaled Duration action is set. Select the downscaling sorting direction of the bundle member service appointments, according to their duration."
+  }
+  salesforce.Lookup FilterCriteriaId {
+    apiName = "ApptBundleAggrPolicy.FilterCriteriaId"
+    inlineHelpText = "Enter the recordset filter criteria used to aggregate the bundle members. You can aggregate only service appointments that meet this criteria."
+    label = "Recordset Filter Criteria ID"
+    relationshipName = "FilterCriteria"
+  }
+  salesforce.Unknown MaxBundleDuration {
+    apiName = "ApptBundleAggrPolicy.MaxBundleDuration"
+    inlineHelpText = "Applies to downscaling aggregations only. Enter the maximum bundle duration, in minutes, calculated from the sum of bundle members after downscaling."
+  }
+  salesforce.Text Name {
+    apiName = "ApptBundleAggrPolicy.Name"
+    inlineHelpText = "Enter a unique name."
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown ShouldUpdateOnCreationOnly {
+    apiName = "ApptBundleAggrPolicy.ShouldUpdateOnCreationOnly"
+  }
+  serviceid Id {
+    apiName = "ApptBundleAggrPolicy.Id"
+    label = "Appointment Bundle Aggregation Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApptBundleAggrPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApptBundleAggrPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApptBundleAggrPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApptBundleAggrPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApptBundleAggrPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApptBundleAggrPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

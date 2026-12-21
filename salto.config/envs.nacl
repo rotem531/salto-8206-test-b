@@ -1,4 +1,10 @@
 envs {
   envs = [
+    {
+      name = "salesforce-2"
+      accountToServiceName = {
+        salesforce = "salesforce"
+      }
+    },
   ]
 }

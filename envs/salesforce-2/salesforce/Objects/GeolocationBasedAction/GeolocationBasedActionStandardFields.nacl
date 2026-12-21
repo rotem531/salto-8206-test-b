@@ -1,0 +1,105 @@
+type salesforce.GeolocationBasedAction {
+  salesforce.LongTextArea ActionData {
+    apiName = "GeolocationBasedAction.ActionData"
+    inlineHelpText = "For Platform Alert, leave this field empty. For Quick Action, enter the API name of the quick action, for example, \"quickAction\": \"Global.LogACall\". For View Record, enter the ID of the record, for example, \"viewRecord\": \"1WLxx000000003FGAQ\"."
+    label = "Action Data"
+    length = 32000
+  }
+  salesforce.Picklist ActionType {
+    apiName = "GeolocationBasedAction.ActionType"
+    label = "Action Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.LongTextArea Description {
+    apiName = "GeolocationBasedAction.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.DateTime InitialTimeInvoked {
+    apiName = "GeolocationBasedAction.InitialTimeInvoked"
+    inlineHelpText = "Captures the first time the mobile worker triggered the action."
+    label = "First Time Triggered"
+  }
+  salesforce.DateTime LastTimeInvoked {
+    apiName = "GeolocationBasedAction.LastTimeInvoked"
+    inlineHelpText = "Captures the last time the mobile worker triggered the action."
+    label = "Last Time Triggered"
+  }
+  salesforce.Text Name {
+    apiName = "GeolocationBasedAction.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Radius {
+    apiName = "GeolocationBasedAction.Radius"
+    inlineHelpText = "Enter a distance between 100 to 5,000 meters. The action is triggered when the mobile worker is within the radius of the associated record."
+    label = "Radius (in meters)"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Lookup ReferenceRecordId {
+    apiName = "GeolocationBasedAction.ReferenceRecordId"
+    inlineHelpText = "The ID of the record associated with the action."
+    label = "Reference Record ID"
+    _required = true
+    relationshipName = "ReferenceRecord"
+  }
+  salesforce.Picklist TriggerType {
+    apiName = "GeolocationBasedAction.TriggerType"
+    inlineHelpText = "Select the event that triggers the action."
+    label = "Trigger Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "GeolocationBasedAction.Id"
+    label = "Geolocation Based Action ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "GeolocationBasedAction.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "GeolocationBasedAction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "GeolocationBasedAction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "GeolocationBasedAction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "GeolocationBasedAction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "GeolocationBasedAction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "GeolocationBasedAction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

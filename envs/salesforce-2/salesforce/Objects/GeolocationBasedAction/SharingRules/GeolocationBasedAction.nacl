@@ -1,0 +1,7 @@
+salesforce.SharingRules GeolocationBasedAction {
+  fullName = "GeolocationBasedAction"
+  _parent = [
+    salesforce.GeolocationBasedAction,
+  ]
+  _alias = "GeolocationBasedAction"
+}

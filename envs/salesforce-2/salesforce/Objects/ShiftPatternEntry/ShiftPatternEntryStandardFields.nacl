@@ -1,0 +1,69 @@
+type salesforce.ShiftPatternEntry {
+  salesforce.Number DayOrder {
+    apiName = "ShiftPatternEntry.DayOrder"
+    label = "Day Position"
+    _required = true
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Unknown Occurrence {
+    apiName = "ShiftPatternEntry.Occurrence"
+  }
+  salesforce.MasterDetail ShiftPatternId {
+    apiName = "ShiftPatternEntry.ShiftPatternId"
+    label = "Shift Pattern ID"
+    _required = true
+    relationshipName = "ShiftPattern"
+  }
+  salesforce.Lookup ShiftTemplateId {
+    apiName = "ShiftPatternEntry.ShiftTemplateId"
+    label = "Shift Template ID"
+    _required = true
+    relationshipName = "ShiftTemplate"
+  }
+  serviceid Id {
+    apiName = "ShiftPatternEntry.Id"
+    label = "Shift Pattern Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ShiftPatternEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ShiftPatternEntry.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ShiftPatternEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ShiftPatternEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ShiftPatternEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ShiftPatternEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ShiftPatternEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

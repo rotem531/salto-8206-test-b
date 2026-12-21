@@ -1,0 +1,58 @@
+type salesforce.ServiceTerritoryLocation {
+  salesforce.Lookup LocationId {
+    apiName = "ServiceTerritoryLocation.LocationId"
+    label = "Location ID"
+    _required = true
+    relationshipName = "Location"
+  }
+  salesforce.MasterDetail ServiceTerritoryId {
+    apiName = "ServiceTerritoryLocation.ServiceTerritoryId"
+    label = "Territory ID"
+    _required = true
+    relationshipName = "ServiceTerritory"
+  }
+  salesforce.AutoNumber ServiceTerritoryLocationNumber {
+    apiName = "ServiceTerritoryLocation.ServiceTerritoryLocationNumber"
+    label = "Service Territory Location Number"
+    _hidden_value = true
+  }
+  serviceid Id {
+    apiName = "ServiceTerritoryLocation.Id"
+    label = "Service Territory Location ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ServiceTerritoryLocation.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ServiceTerritoryLocation.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ServiceTerritoryLocation.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ServiceTerritoryLocation.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ServiceTerritoryLocation.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ServiceTerritoryLocation.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

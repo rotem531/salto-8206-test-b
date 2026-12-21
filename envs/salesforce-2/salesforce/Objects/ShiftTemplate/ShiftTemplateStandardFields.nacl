@@ -1,0 +1,109 @@
+type salesforce.ShiftTemplate {
+  salesforce.Text BackgroundColor {
+    apiName = "ShiftTemplate.BackgroundColor"
+    inlineHelpText = "Set a background color to highlight shifts in the schedule view."
+    label = "Background Color"
+    length = 7
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.TextArea Description {
+    apiName = "ShiftTemplate.Description"
+    label = "Description"
+  }
+  salesforce.Number Duration {
+    apiName = "ShiftTemplate.Duration"
+    label = "Work Duration (Hours)"
+    _required = true
+    scale = 2
+    precision = 6
+    unique = false
+  }
+  salesforce.Lookup Id {
+    apiName = "ShiftTemplate.Id"
+    label = "Shift Template ID"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "ShiftTemplate.IsActive"
+    label = "Active"
+  }
+  salesforce.Checkbox IsNonStandard {
+    apiName = "ShiftTemplate.IsNonStandard"
+    label = "Non-Standard"
+    defaultValue = false
+  }
+  salesforce.Lookup JobProfileId {
+    apiName = "ShiftTemplate.JobProfileId"
+    label = "Job Profile ID"
+    relationshipName = "JobProfile"
+  }
+  salesforce.Text Name {
+    apiName = "ShiftTemplate.Name"
+    label = "Shift Template Name"
+    _required = true
+    length = 50
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ShiftTemplate.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RecordsetFilterCriteriaId {
+    apiName = "ShiftTemplate.RecordsetFilterCriteriaId"
+    label = "Recordset Filter Criteria ID"
+    relationshipName = "RecordsetFilterCriteria"
+  }
+  salesforce.Picklist ShiftTemplateDurationType {
+    apiName = "ShiftTemplate.ShiftTemplateDurationType"
+    label = "Duration Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Time StartTime {
+    apiName = "ShiftTemplate.StartTime"
+    label = "Start Time"
+    _required = true
+  }
+  salesforce.Picklist TimeSlotType {
+    apiName = "ShiftTemplate.TimeSlotType"
+    label = "Time Slot Type"
+    restricted = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ShiftTemplate.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ShiftTemplate.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ShiftTemplate.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ShiftTemplate.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ShiftTemplate.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ShiftTemplate.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

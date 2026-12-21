@@ -1,0 +1,124 @@
+type salesforce.ProductRequestLineItem {
+  salesforce.Lookup AccountId {
+    apiName = "ProductRequestLineItem.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Lookup CaseId {
+    apiName = "ProductRequestLineItem.CaseId"
+    label = "Case ID"
+    relationshipName = "Case"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ProductRequestLineItem.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Lookup DestinationLocationId {
+    apiName = "ProductRequestLineItem.DestinationLocationId"
+    label = "Destination Location ID"
+    relationshipName = "DestinationLocation"
+  }
+  salesforce.DateTime NeedByDate {
+    apiName = "ProductRequestLineItem.NeedByDate"
+    label = "Need By Date"
+  }
+  salesforce.MasterDetail ParentId {
+    apiName = "ProductRequestLineItem.ParentId"
+    label = "Product Request ID"
+    _required = true
+    relationshipName = "Parent"
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "ProductRequestLineItem.Product2Id"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product2"
+  }
+  salesforce.Number QuantityRequested {
+    apiName = "ProductRequestLineItem.QuantityRequested"
+    label = "Quantity Requested"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist QuantityUnitOfMeasure {
+    apiName = "ProductRequestLineItem.QuantityUnitOfMeasure"
+    label = "Quantity Unit Of Measure"
+    restricted = false
+  }
+  salesforce.Address ShipToAddress {
+    apiName = "ProductRequestLineItem.ShipToAddress"
+    label = "Ship To Address"
+  }
+  salesforce.Picklist ShipmentType {
+    apiName = "ProductRequestLineItem.ShipmentType"
+    label = "Shipment Type"
+    restricted = false
+  }
+  salesforce.Lookup SourceLocationId {
+    apiName = "ProductRequestLineItem.SourceLocationId"
+    label = "Source Location ID"
+    relationshipName = "SourceLocation"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductRequestLineItem.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Lookup WorkOrderId {
+    apiName = "ProductRequestLineItem.WorkOrderId"
+    label = "Work Order ID"
+    relationshipName = "WorkOrder"
+  }
+  salesforce.Lookup WorkOrderLineItemId {
+    apiName = "ProductRequestLineItem.WorkOrderLineItemId"
+    label = "Work Order Line Item ID"
+    relationshipName = "WorkOrderLineItem"
+  }
+  serviceid Id {
+    apiName = "ProductRequestLineItem.Id"
+    label = "Product Request Line Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductRequestLineItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductRequestLineItemNumber {
+    apiName = "ProductRequestLineItem.ProductRequestLineItemNumber"
+    label = "Product Request Line Item Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductRequestLineItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductRequestLineItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductRequestLineItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductRequestLineItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductRequestLineItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

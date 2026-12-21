@@ -1,0 +1,133 @@
+type salesforce.Shipment {
+  salesforce.DateTime ActualDeliveryDate {
+    apiName = "Shipment.ActualDeliveryDate"
+    label = "Actual Delivery Date"
+  }
+  salesforce.Lookup DeliveredToId {
+    apiName = "Shipment.DeliveredToId"
+    label = "Delivered To ID"
+    relationshipName = "DeliveredTo"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "Shipment.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Lookup DestinationLocationId {
+    apiName = "Shipment.DestinationLocationId"
+    label = "Destination Location ID"
+    relationshipName = "DestinationLocation"
+  }
+  salesforce.DateTime ExpectedDeliveryDate {
+    apiName = "Shipment.ExpectedDeliveryDate"
+    label = "Expected Delivery Date"
+  }
+  salesforce.Lookup FulfillmentOrderId {
+    apiName = "Shipment.FulfillmentOrderId"
+    label = "Fulfillment Order ID"
+    relationshipName = "FulfillmentOrder"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Shipment.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist Provider {
+    apiName = "Shipment.Provider"
+    label = "Shipping Provider"
+    restricted = false
+  }
+  salesforce.Lookup ReturnOrderId {
+    apiName = "Shipment.ReturnOrderId"
+    label = "Return Order ID"
+    relationshipName = "ReturnOrder"
+  }
+  salesforce.Address ShipFromAddress {
+    apiName = "Shipment.ShipFromAddress"
+    label = "Ship From Address"
+  }
+  salesforce.Address ShipToAddress {
+    apiName = "Shipment.ShipToAddress"
+    label = "Ship To Address"
+  }
+  salesforce.Text ShipToName {
+    apiName = "Shipment.ShipToName"
+    label = "Ship To Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup SourceLocationId {
+    apiName = "Shipment.SourceLocationId"
+    label = "Source Location ID"
+    relationshipName = "SourceLocation"
+  }
+  salesforce.Picklist Status {
+    apiName = "Shipment.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Summary TotalItemsQuantity {
+    apiName = "Shipment.TotalItemsQuantity"
+    label = "Total Items Quantity"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Text TrackingNumber {
+    apiName = "Shipment.TrackingNumber"
+    label = "Tracking Number"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Url TrackingUrl {
+    apiName = "Shipment.TrackingUrl"
+    label = "Tracking URL"
+  }
+  serviceid Id {
+    apiName = "Shipment.Id"
+    label = "Shipment ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Shipment.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ShipmentNumber {
+    apiName = "Shipment.ShipmentNumber"
+    label = "Shipment Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Shipment.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Shipment.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Shipment.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Shipment.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Shipment.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,80 @@
+type salesforce.ExpenseReportEntry {
+  salesforce.Currency Amount {
+    apiName = "ExpenseReportEntry.Amount"
+    label = "Amount"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup ExpenseId {
+    apiName = "ExpenseReportEntry.ExpenseId"
+    label = "Expense ID"
+    _required = true
+    relationshipName = "Expense"
+  }
+  salesforce.MasterDetail ExpenseReportId {
+    apiName = "ExpenseReportEntry.ExpenseReportId"
+    label = "Expense Report ID"
+    _required = true
+    relationshipName = "ExpenseReport"
+  }
+  salesforce.Picklist ExpenseType {
+    apiName = "ExpenseReportEntry.ExpenseType"
+    label = "Expense Type"
+    restricted = false
+  }
+  salesforce.Text Title {
+    apiName = "ExpenseReportEntry.Title"
+    label = "Title"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date TransactionDate {
+    apiName = "ExpenseReportEntry.TransactionDate"
+    label = "Transaction Date"
+  }
+  serviceid Id {
+    apiName = "ExpenseReportEntry.Id"
+    label = "Expense Report Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ExpenseReportEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ExpenseReportEntryNumber {
+    apiName = "ExpenseReportEntry.ExpenseReportEntryNumber"
+    label = "Expense Report Entry Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ExpenseReportEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ExpenseReportEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ExpenseReportEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ExpenseReportEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ExpenseReportEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

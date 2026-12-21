@@ -1,0 +1,74 @@
+type salesforce.ServiceReport {
+  salesforce.Lookup ContentVersionDocumentId {
+    apiName = "ServiceReport.ContentVersionDocumentId"
+    label = "Content Version ID"
+    relationshipName = "ContentVersionDocument"
+  }
+  salesforce.Checkbox IsSigned {
+    apiName = "ServiceReport.IsSigned"
+    label = "Signed"
+    defaultValue = false
+  }
+  salesforce.MasterDetail ParentId {
+    apiName = "ServiceReport.ParentId"
+    label = "Parent ID"
+    _required = true
+    relationshipName = "Parent"
+  }
+  salesforce.Picklist ServiceReportLanguage {
+    apiName = "ServiceReport.ServiceReportLanguage"
+    label = "Service Report Language"
+    restricted = true
+  }
+  salesforce.AutoNumber ServiceReportNumber {
+    apiName = "ServiceReport.ServiceReportNumber"
+    label = "Service Report Name"
+    _hidden_value = true
+  }
+  salesforce.Text Template {
+    apiName = "ServiceReport.Template"
+    label = "Service Report Template"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "ServiceReport.Id"
+    label = "Service Report ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ServiceReport.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ServiceReport.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ServiceReport.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ServiceReport.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ServiceReport.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ServiceReport.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,76 @@
+type salesforce.ApptBundleRestrictPolicy {
+  salesforce.MasterDetail BundlePolicyId {
+    apiName = "ApptBundleRestrictPolicy.BundlePolicyId"
+    label = "Appointment Bundle Policy ID"
+    _required = true
+    relationshipName = "BundlePolicy"
+  }
+  salesforce.Unknown DoesAllowEmpty {
+    apiName = "ApptBundleRestrictPolicy.DoesAllowEmpty"
+    inlineHelpText = "Allow a bundle member service appointment with an empty Restriction Field Name to be bundled."
+  }
+  salesforce.Unknown DoesRestrictAutomaticMode {
+    apiName = "ApptBundleRestrictPolicy.DoesRestrictAutomaticMode"
+    inlineHelpText = "Apply this restriction with automatic bundling."
+  }
+  salesforce.Unknown DoesRestrictManualMode {
+    apiName = "ApptBundleRestrictPolicy.DoesRestrictManualMode"
+    inlineHelpText = "Apply this restriction with manual bundling."
+  }
+  salesforce.Unknown IsRestrictByDateOnly {
+    apiName = "ApptBundleRestrictPolicy.IsRestrictByDateOnly"
+    inlineHelpText = "Restriction Field Name must be of type Date/Time. Restrict bundle based on the calendar date only, ignoring the time of day."
+  }
+  salesforce.Text Name {
+    apiName = "ApptBundleRestrictPolicy.Name"
+    inlineHelpText = "Enter a unique name."
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Unknown RestrictionFieldName {
+    apiName = "ApptBundleRestrictPolicy.RestrictionFieldName"
+    inlineHelpText = "Select the bundle member service appointment field used to apply the restriction. Only bundle member service appointments with the same value can be bundled together."
+  }
+  serviceid Id {
+    apiName = "ApptBundleRestrictPolicy.Id"
+    label = "Appointment Bundle Restriction Policy ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApptBundleRestrictPolicy.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApptBundleRestrictPolicy.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApptBundleRestrictPolicy.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApptBundleRestrictPolicy.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApptBundleRestrictPolicy.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApptBundleRestrictPolicy.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

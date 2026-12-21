@@ -1,0 +1,73 @@
+type salesforce.RecordsetFltrCritMonitor {
+  salesforce.Lookup AssetId {
+    apiName = "RecordsetFltrCritMonitor.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.Text Description {
+    apiName = "RecordsetFltrCritMonitor.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsWithinThreshold {
+    apiName = "RecordsetFltrCritMonitor.IsWithinThreshold"
+    label = "Within Threshold"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "RecordsetFltrCritMonitor.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail RecordsetFilterCriteriaId {
+    apiName = "RecordsetFltrCritMonitor.RecordsetFilterCriteriaId"
+    label = "Recordset Filter Criteria ID"
+    _required = true
+    relationshipName = "RecordsetFilterCriteria"
+  }
+  serviceid Id {
+    apiName = "RecordsetFltrCritMonitor.Id"
+    label = "Recordset Filter Criteria Monitor ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RecordsetFltrCritMonitor.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RecordsetFltrCritMonitor.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RecordsetFltrCritMonitor.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RecordsetFltrCritMonitor.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RecordsetFltrCritMonitor.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RecordsetFltrCritMonitor.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,17 @@
+type salesforce.ShiftAllocationRequest {
+  salesforce.Unknown ApprovalStatus {
+    apiName = "ShiftAllocationRequest.ApprovalStatus"
+  }
+  salesforce.Lookup CurrentAssigneeId {
+    apiName = "ShiftAllocationRequest.CurrentAssigneeId"
+  }
+  salesforce.Unknown RequestType {
+    apiName = "ShiftAllocationRequest.RequestType"
+  }
+  salesforce.Lookup RequestingAssigneeId {
+    apiName = "ShiftAllocationRequest.RequestingAssigneeId"
+  }
+  salesforce.MasterDetail ShiftId {
+    apiName = "ShiftAllocationRequest.ShiftId"
+  }
+}

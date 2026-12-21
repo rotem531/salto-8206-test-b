@@ -1,0 +1,15 @@
+salesforce.EmailTemplate ReproClassic_Repro_Classic_1@duu {
+  available = true
+  encodingKey = "UTF-8"
+  name = "Repro Classic 1"
+  style = "none"
+  subject = "Repro Classic 1"
+  type = "text"
+  uiType = "Aloha"
+  fullName = "ReproClassic/Repro_Classic_1"
+  content = file("salesforce/Records/EmailTemplate/ReproClassic/Repro_Classic_1/Repro_Classic_1.email")
+  _parent = [
+    salesforce.EmailFolder.instance.ReproClassic,
+  ]
+  _alias = "ReproClassic/Repro_Classic_1"
+}

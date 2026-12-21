@@ -1,0 +1,64 @@
+type salesforce.ProductConsumedState {
+  salesforce.Picklist ConsumedState {
+    apiName = "ProductConsumedState.ConsumedState"
+    label = "Consumed State"
+    _required = true
+    restricted = true
+  }
+  salesforce.MasterDetail ProductConsumedId {
+    apiName = "ProductConsumedState.ProductConsumedId"
+    label = "Product Consumed ID"
+    _required = true
+    relationshipName = "ProductConsumed"
+  }
+  salesforce.Lookup SerializedProductId {
+    apiName = "ProductConsumedState.SerializedProductId"
+    label = "Serialized Product ID"
+    _required = true
+    relationshipName = "SerializedProduct"
+  }
+  serviceid Id {
+    apiName = "ProductConsumedState.Id"
+    label = "Product Consumed State Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductConsumedState.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductConsumedState.Name"
+    label = "Product Consumed State Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductConsumedState.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductConsumedState.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductConsumedState.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductConsumedState.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductConsumedState.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

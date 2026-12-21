@@ -1,0 +1,92 @@
+type salesforce.RecordsetFilterCriteria {
+  salesforce.Text CustomLogic {
+    apiName = "RecordsetFilterCriteria.CustomLogic"
+    inlineHelpText = "Define the logic of the conditions. To group conditions, use parentheses around the parameters, for example 1 AND (2 OR 3). If you add another condition, the custom logic is updated automatically to 1 AND (2 OR 3) AND 4."
+    label = "Custom Logic"
+    length = 50
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "RecordsetFilterCriteria.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Picklist FilteredObject {
+    apiName = "RecordsetFilterCriteria.FilteredObject"
+    inlineHelpText = "Choose the object that stores the attributes you want to use in the filter conditions."
+    label = "Filtered Object"
+    _required = true
+    restricted = true
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "RecordsetFilterCriteria.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Picklist LogicalOperator {
+    apiName = "RecordsetFilterCriteria.LogicalOperator"
+    label = "Logical Operator"
+    restricted = true
+  }
+  salesforce.Text Name {
+    apiName = "RecordsetFilterCriteria.Name"
+    label = "Recordset Filter Criteria Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "RecordsetFilterCriteria.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Picklist SourceObject {
+    apiName = "RecordsetFilterCriteria.SourceObject"
+    inlineHelpText = "The filter criteria is added to records in the source object."
+    label = "Source Object"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "RecordsetFilterCriteria.Id"
+    label = "Recordset Filter Criteria ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RecordsetFilterCriteria.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RecordsetFilterCriteria.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RecordsetFilterCriteria.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RecordsetFilterCriteria.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RecordsetFilterCriteria.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RecordsetFilterCriteria.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

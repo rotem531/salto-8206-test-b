@@ -1,0 +1,112 @@
+type salesforce.TimeSheetEntry {
+  salesforce.Picklist Category {
+    apiName = "TimeSheetEntry.Category"
+    label = "Category"
+    restricted = true
+  }
+  salesforce.LongTextArea Description {
+    apiName = "TimeSheetEntry.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Number DurationInMinutes {
+    apiName = "TimeSheetEntry.DurationInMinutes"
+    label = "Duration (In Minutes)"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.DateTime EndTime {
+    apiName = "TimeSheetEntry.EndTime"
+    label = "End Time"
+  }
+  salesforce.Picklist LocationTimeZone {
+    apiName = "TimeSheetEntry.LocationTimeZone"
+    label = "Location Time Zone"
+    restricted = true
+  }
+  salesforce.Lookup ReferenceRecordId {
+    apiName = "TimeSheetEntry.ReferenceRecordId"
+  }
+  salesforce.DateTime StartTime {
+    apiName = "TimeSheetEntry.StartTime"
+    label = "Start Time"
+  }
+  salesforce.Picklist Status {
+    apiName = "TimeSheetEntry.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Text Subject {
+    apiName = "TimeSheetEntry.Subject"
+    label = "Subject"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.MasterDetail TimeSheetId {
+    apiName = "TimeSheetEntry.TimeSheetId"
+    label = "Time Sheet ID"
+    _required = true
+    relationshipName = "TimeSheet"
+  }
+  salesforce.Picklist Type {
+    apiName = "TimeSheetEntry.Type"
+    label = "Type"
+    restricted = false
+  }
+  salesforce.Lookup WorkOrderId {
+    apiName = "TimeSheetEntry.WorkOrderId"
+    label = "Work Order ID"
+    relationshipName = "WorkOrder"
+  }
+  salesforce.Lookup WorkOrderLineItemId {
+    apiName = "TimeSheetEntry.WorkOrderLineItemId"
+    label = "Work Order Line Item ID"
+    relationshipName = "WorkOrderLineItem"
+  }
+  serviceid Id {
+    apiName = "TimeSheetEntry.Id"
+    label = "Time Sheet Entry ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "TimeSheetEntry.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber TimeSheetEntryNumber {
+    apiName = "TimeSheetEntry.TimeSheetEntryNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "TimeSheetEntry.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "TimeSheetEntry.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "TimeSheetEntry.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "TimeSheetEntry.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "TimeSheetEntry.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,85 @@
+type salesforce.SerializedProduct {
+  salesforce.Lookup AssetId {
+    apiName = "SerializedProduct.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.Date ExpirationDate {
+    apiName = "SerializedProduct.ExpirationDate"
+    label = "Expiration Date"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "SerializedProduct.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "SerializedProduct.Product2Id"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product2"
+  }
+  salesforce.Lookup ProductItemId {
+    apiName = "SerializedProduct.ProductItemId"
+    label = "Product Item ID"
+    relationshipName = "ProductItem"
+  }
+  salesforce.Text SerialNumber {
+    apiName = "SerializedProduct.SerialNumber"
+    label = "Serial Number"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist Status {
+    apiName = "SerializedProduct.Status"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "SerializedProduct.Id"
+    label = "Serialized Product ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SerializedProduct.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "SerializedProduct.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SerializedProduct.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SerializedProduct.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SerializedProduct.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SerializedProduct.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SerializedProduct.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

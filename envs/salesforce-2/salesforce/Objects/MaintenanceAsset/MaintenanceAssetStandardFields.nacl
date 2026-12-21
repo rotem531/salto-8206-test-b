@@ -1,0 +1,74 @@
+type salesforce.MaintenanceAsset {
+  salesforce.Lookup AssetId {
+    apiName = "MaintenanceAsset.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.Lookup ContractLineItemId {
+    apiName = "MaintenanceAsset.ContractLineItemId"
+    label = "Contract Line Item ID"
+    relationshipName = "ContractLineItem"
+  }
+  salesforce.AutoNumber MaintenanceAssetNumber {
+    apiName = "MaintenanceAsset.MaintenanceAssetNumber"
+    label = "Maintenance Asset Number"
+    _hidden_value = true
+  }
+  salesforce.MasterDetail MaintenancePlanId {
+    apiName = "MaintenanceAsset.MaintenancePlanId"
+    label = "Maintenance Plan ID"
+    _required = true
+    relationshipName = "MaintenancePlan"
+  }
+  salesforce.Date NextSuggestedMaintenanceDate {
+    apiName = "MaintenanceAsset.NextSuggestedMaintenanceDate"
+    inlineHelpText = "The suggested date of service for the work order in the next batch generated for this maintenance asset. The value is updated after each batch is generated."
+    label = "Date of the first work order in the next batch"
+  }
+  salesforce.Lookup WorkTypeId {
+    apiName = "MaintenanceAsset.WorkTypeId"
+    inlineHelpText = "Set the work type that governs the duration, required skills and products, and linked articles inherited by generated work orders."
+    label = "Work Type ID"
+    relationshipName = "WorkType"
+  }
+  serviceid Id {
+    apiName = "MaintenanceAsset.Id"
+    label = "Maintenance Asset ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "MaintenanceAsset.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "MaintenanceAsset.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "MaintenanceAsset.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "MaintenanceAsset.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "MaintenanceAsset.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "MaintenanceAsset.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

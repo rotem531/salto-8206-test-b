@@ -1,0 +1,112 @@
+type salesforce.DynamicDataCapture {
+  salesforce.Text ActionDefinition {
+    apiName = "DynamicDataCapture.ActionDefinition"
+    inlineHelpText = "Select the associated Data Capture Flow or Discovery Framework Data Capture Flow"
+    label = "Action Definition"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist ActionType {
+    apiName = "DynamicDataCapture.ActionType"
+    label = "Action Type"
+    restricted = true
+  }
+  salesforce.TextArea Description {
+    apiName = "DynamicDataCapture.Description"
+    label = "Description"
+  }
+  salesforce.Number ExecutionOrder {
+    apiName = "DynamicDataCapture.ExecutionOrder"
+    label = "Execution Order"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Checkbox IsRequired {
+    apiName = "DynamicDataCapture.IsRequired"
+    label = "Required"
+  }
+  salesforce.Text Name {
+    apiName = "DynamicDataCapture.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ParentRecordId {
+    apiName = "DynamicDataCapture.ParentRecordId"
+    label = "Parent Record ID"
+    _required = true
+    relationshipName = "ParentRecord"
+  }
+  salesforce.Text ParentRecordType {
+    apiName = "DynamicDataCapture.ParentRecordType"
+    label = "Parent Record Type"
+    length = 50
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup PausedFlowInterviewId {
+    apiName = "DynamicDataCapture.PausedFlowInterviewId"
+    label = "Paused Flow Interview ID"
+    relationshipName = "PausedFlowInterview"
+  }
+  salesforce.Picklist ProcessType {
+    apiName = "DynamicDataCapture.ProcessType"
+    label = "Process Type"
+    restricted = true
+  }
+  salesforce.Picklist StatusCategory {
+    apiName = "DynamicDataCapture.StatusCategory"
+    label = "Status"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "DynamicDataCapture.Id"
+    label = "Form ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "DynamicDataCapture.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DynamicDataCapture.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DynamicDataCapture.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DynamicDataCapture.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DynamicDataCapture.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DynamicDataCapture.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DynamicDataCapture.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

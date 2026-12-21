@@ -1,0 +1,69 @@
+salesforce.Layout SchedulingWorkspaceTerritory_Scheduling_Workspace_Territory_Layout@bsss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "General Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.SchedulingWorkspaceTerritory.field.SchedulingWorkspaceId
+            },
+            {
+              behavior = "Required"
+              field = salesforce.SchedulingWorkspaceTerritory.field.ServiceTerritoryId
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.SchedulingWorkspaceTerritory.field.IsCollapsed
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.SchedulingWorkspaceTerritory.field.CreatedById
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.SchedulingWorkspaceTerritory.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "SchedulingWorkspaceTerritory-Scheduling Workspace Territory Layout"
+  _parent = [
+    salesforce.SchedulingWorkspaceTerritory,
+  ]
+  _alias = "SchedulingWorkspaceTerritory-Scheduling Workspace Territory Layout"
+}

@@ -1,0 +1,110 @@
+type salesforce.AssignedResource {
+  salesforce.Number ActualTravelTime {
+    apiName = "AssignedResource.ActualTravelTime"
+    label = "Actual Travel Time (Minutes)"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.AutoNumber AssignedResourceNumber {
+    apiName = "AssignedResource.AssignedResourceNumber"
+    label = "Assigned Resource Number"
+    _hidden_value = true
+  }
+  salesforce.Number EstimatedTravelTime {
+    apiName = "AssignedResource.EstimatedTravelTime"
+    label = "Estimated Travel Time (Minutes)"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup EventId {
+    apiName = "AssignedResource.EventId"
+    label = "Activity ID"
+    relationshipName = "Event"
+  }
+  salesforce.Checkbox IsRequiredResource {
+    apiName = "AssignedResource.IsRequiredResource"
+    label = "Required Resource"
+    defaultValue = false
+  }
+  salesforce.Unknown IsTravelFromHomeBase {
+    apiName = "AssignedResource.IsTravelFromHomeBase"
+    inlineHelpText = "Determines whether the resource's travel to the service appointment starts from their home base. The default is false."
+  }
+  salesforce.Picklist Role {
+    apiName = "AssignedResource.Role"
+    label = "Role"
+  }
+  salesforce.MasterDetail ServiceAppointmentId {
+    apiName = "AssignedResource.ServiceAppointmentId"
+    label = "Service Appointment ID"
+    _required = true
+    relationshipName = "ServiceAppointment"
+  }
+  salesforce.Lookup ServiceCrewId {
+    apiName = "AssignedResource.ServiceCrewId"
+    label = "Service Crew ID"
+    relationshipName = "ServiceCrew"
+  }
+  salesforce.Lookup ServiceResourceId {
+    apiName = "AssignedResource.ServiceResourceId"
+    label = "Service Resource ID"
+    _required = true
+    relationshipName = "ServiceResource"
+  }
+  salesforce.Text Transaction {
+    apiName = "AssignedResource.Transaction"
+    label = "Transaction"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number TravelTimeBuffer {
+    apiName = "AssignedResource.TravelTimeBuffer"
+    inlineHelpText = "Number of minutes added to the estimated travel time to cover additional time, such as for parking."
+    label = "Travel Time Buffer (in minutes)"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  serviceid Id {
+    apiName = "AssignedResource.Id"
+    label = "Assigned Resource ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssignedResource.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssignedResource.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssignedResource.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssignedResource.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssignedResource.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssignedResource.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

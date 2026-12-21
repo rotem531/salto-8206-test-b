@@ -1,0 +1,80 @@
+type salesforce.ApptBundleAggrDurDnscale {
+  salesforce.MasterDetail BundleAggregationPolicyId {
+    apiName = "ApptBundleAggrDurDnscale.BundleAggregationPolicyId"
+    label = "Appointment Bundle Aggregation Policy ID"
+    _required = true
+    relationshipName = "BundleAggregationPolicy"
+  }
+  salesforce.Number FromBundleMemberNumber {
+    apiName = "ApptBundleAggrDurDnscale.FromBundleMemberNumber"
+    inlineHelpText = "Enter the first bundle member’s number that the downscale applies to."
+    label = "From Bundle Member Number"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Unknown MaxReduction {
+    apiName = "ApptBundleAggrDurDnscale.MaxReduction"
+    inlineHelpText = "Enter the maximum reduction for a bundle member service appointment, in minutes."
+  }
+  salesforce.Text Name {
+    apiName = "ApptBundleAggrDurDnscale.Name"
+    inlineHelpText = "Enter a unique name."
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number PercentageOfReduction {
+    apiName = "ApptBundleAggrDurDnscale.PercentageOfReduction"
+    inlineHelpText = "Enter the percentage of duration reduction."
+    label = "Percentage of Reduction"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Unknown ToBundleMemberNumber {
+    apiName = "ApptBundleAggrDurDnscale.ToBundleMemberNumber"
+    inlineHelpText = "Enter the last bundle member’s number that the downscale applies to. To always downscale to the last bundle member, use an empty value."
+  }
+  serviceid Id {
+    apiName = "ApptBundleAggrDurDnscale.Id"
+    label = "Appointment Bundle Aggregation Duration Downscale ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApptBundleAggrDurDnscale.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApptBundleAggrDurDnscale.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApptBundleAggrDurDnscale.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApptBundleAggrDurDnscale.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApptBundleAggrDurDnscale.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApptBundleAggrDurDnscale.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

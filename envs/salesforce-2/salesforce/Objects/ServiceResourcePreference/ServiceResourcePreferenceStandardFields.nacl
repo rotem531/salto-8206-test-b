@@ -1,0 +1,73 @@
+type salesforce.ServiceResourcePreference {
+  salesforce.Date EndDate {
+    apiName = "ServiceResourcePreference.EndDate"
+    label = "End Date"
+  }
+  salesforce.Lookup OperatingHoursId {
+    apiName = "ServiceResourcePreference.OperatingHoursId"
+    label = "Operating Hour ID"
+    _required = true
+    relationshipName = "OperatingHours"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ServiceResourcePreference.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ServiceResourceId {
+    apiName = "ServiceResourcePreference.ServiceResourceId"
+    label = "Resource ID"
+    _required = true
+    relationshipName = "ServiceResource"
+  }
+  salesforce.Date StartDate {
+    apiName = "ServiceResourcePreference.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "ServiceResourcePreference.Id"
+    label = "Service Resource Preference ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ServiceResourcePreference.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ServiceResourcePreference.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ServiceResourcePreference.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ServiceResourcePreference.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ServiceResourcePreference.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ServiceResourcePreference.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ServiceResourcePreference.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

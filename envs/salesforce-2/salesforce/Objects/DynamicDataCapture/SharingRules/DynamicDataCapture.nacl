@@ -1,0 +1,7 @@
+salesforce.SharingRules DynamicDataCapture {
+  fullName = "DynamicDataCapture"
+  _parent = [
+    salesforce.DynamicDataCapture,
+  ]
+  _alias = "DynamicDataCapture"
+}

@@ -1,0 +1,7 @@
+salesforce.SharingRules PayGroup {
+  fullName = "PayGroup"
+  _parent = [
+    salesforce.PayGroup,
+  ]
+  _alias = "PayGroup"
+}

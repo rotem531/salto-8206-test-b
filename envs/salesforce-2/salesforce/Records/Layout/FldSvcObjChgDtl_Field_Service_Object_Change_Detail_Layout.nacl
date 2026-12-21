@@ -1,0 +1,64 @@
+salesforce.Layout FldSvcObjChgDtl_Field_Service_Object_Change_Detail_Layout@bsssss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "FldSvcObjChgId"
+            },
+            {
+              behavior = "Required"
+              field = "FieldChangedName"
+            },
+            {
+              behavior = "Edit"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Edit"
+              field = "LastModifiedById"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = "FieldChangedValue"
+            },
+            {
+              behavior = "Edit"
+              field = "CreatedDate"
+            },
+            {
+              behavior = "Edit"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FldSvcObjChgDtl-Field Service Object Change Detail Layout"
+  _alias = "FldSvcObjChgDtl-Field Service Object Change Detail Layout"
+}

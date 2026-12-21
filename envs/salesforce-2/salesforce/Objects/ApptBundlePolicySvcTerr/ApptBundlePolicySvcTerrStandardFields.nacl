@@ -1,0 +1,61 @@
+type salesforce.ApptBundlePolicySvcTerr {
+  salesforce.MasterDetail BundlePolicyId {
+    apiName = "ApptBundlePolicySvcTerr.BundlePolicyId"
+    label = "Appointment Bundle Policy ID"
+    _required = true
+    relationshipName = "BundlePolicy"
+  }
+  salesforce.Text Name {
+    apiName = "ApptBundlePolicySvcTerr.Name"
+    inlineHelpText = "Enter a unique name."
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup ServiceTerritoryId {
+    apiName = "ApptBundlePolicySvcTerr.ServiceTerritoryId"
+    label = "Territory ID"
+    relationshipName = "ServiceTerritory"
+  }
+  serviceid Id {
+    apiName = "ApptBundlePolicySvcTerr.Id"
+    label = "Appointment Bundle Policy Service Territory ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ApptBundlePolicySvcTerr.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ApptBundlePolicySvcTerr.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ApptBundlePolicySvcTerr.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ApptBundlePolicySvcTerr.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ApptBundlePolicySvcTerr.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ApptBundlePolicySvcTerr.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

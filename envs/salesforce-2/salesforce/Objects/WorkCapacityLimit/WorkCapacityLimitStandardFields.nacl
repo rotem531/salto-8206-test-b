@@ -1,0 +1,177 @@
+type salesforce.WorkCapacityLimit {
+  salesforce.Text CapacityLimitRelaxation {
+    apiName = "WorkCapacityLimit.CapacityLimitRelaxation"
+    inlineHelpText = '''
+Define when this limit is overridden.
+            If the limit override policy is set per limit in Field Service Settings:
+            Empty value - no override.
+            0 - override starts at midnight on the day of service.
+            Positive integer - override starts this number of hours after midnight.
+            Negative integer - override starts this number of hours before midnight.
+            If the limit override policy isn’t set per limit, this value is ignored.
+'''
+    label = "Limit Override Policy"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Description {
+    apiName = "WorkCapacityLimit.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date EndDate {
+    apiName = "WorkCapacityLimit.EndDate"
+    label = "End Date"
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "WorkCapacityLimit.IsActive"
+    inlineHelpText = "Save the record and then activate it. You can't update fields in an active record."
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsFriday {
+    apiName = "WorkCapacityLimit.IsFriday"
+    label = "Friday"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsMonday {
+    apiName = "WorkCapacityLimit.IsMonday"
+    label = "Monday"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSaturday {
+    apiName = "WorkCapacityLimit.IsSaturday"
+    label = "Saturday"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSunday {
+    apiName = "WorkCapacityLimit.IsSunday"
+    label = "Sunday"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSvcTerrOnlyLimit {
+    apiName = "WorkCapacityLimit.IsSvcTerrOnlyLimit"
+    inlineHelpText = "Apply this work capacity limit to the entire service territory."
+    label = "Service Territory Limit"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsThursday {
+    apiName = "WorkCapacityLimit.IsThursday"
+    label = "Thursday"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsTuesday {
+    apiName = "WorkCapacityLimit.IsTuesday"
+    label = "Tuesday"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsWednesday {
+    apiName = "WorkCapacityLimit.IsWednesday"
+    label = "Wednesday"
+    defaultValue = false
+  }
+  salesforce.Picklist LimitationUnits {
+    apiName = "WorkCapacityLimit.LimitationUnits"
+    label = "Limitation Units"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number LimitationValue {
+    apiName = "WorkCapacityLimit.LimitationValue"
+    inlineHelpText = "Enter the number of hours or a percentage as a whole number."
+    label = "Limitation Value"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "WorkCapacityLimit.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ServiceTerritoryId {
+    apiName = "WorkCapacityLimit.ServiceTerritoryId"
+    label = "Territory ID"
+    relationshipName = "ServiceTerritory"
+  }
+  salesforce.Date StartDate {
+    apiName = "WorkCapacityLimit.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Picklist SvcApptField {
+    apiName = "WorkCapacityLimit.SvcApptField"
+    inlineHelpText = "You can only select a service appointment field in the first work capacity limit instance."
+    label = "Service Appointment Field"
+    restricted = true
+  }
+  salesforce.Text SvcApptFieldValDplyNm {
+    apiName = "WorkCapacityLimit.SvcApptFieldValDplyNm"
+    label = "Field Value Display Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text SvcApptFieldValue {
+    apiName = "WorkCapacityLimit.SvcApptFieldValue"
+    label = "Field Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist TimePeriod {
+    apiName = "WorkCapacityLimit.TimePeriod"
+    label = "Time Period"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "WorkCapacityLimit.Id"
+    label = "Work Capacity Limit ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WorkCapacityLimit.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber WorkCapacityLimitNumber {
+    apiName = "WorkCapacityLimit.WorkCapacityLimitNumber"
+    label = "Limit Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WorkCapacityLimit.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WorkCapacityLimit.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WorkCapacityLimit.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WorkCapacityLimit.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WorkCapacityLimit.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

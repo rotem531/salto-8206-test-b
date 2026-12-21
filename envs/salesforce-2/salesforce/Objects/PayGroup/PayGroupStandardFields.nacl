@@ -1,0 +1,22 @@
+type salesforce.PayGroup {
+  salesforce.Unknown Description {
+    apiName = "PayGroup.Description"
+  }
+  salesforce.Unknown IsDefault {
+    apiName = "PayGroup.IsDefault"
+  }
+  salesforce.Unknown Name {
+    apiName = "PayGroup.Name"
+  }
+  salesforce.Unknown NumberOfDaysInPayPeriod {
+    apiName = "PayGroup.NumberOfDaysInPayPeriod"
+    inlineHelpText = "The number of days in the pay period."
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "PayGroup.OwnerId"
+  }
+  salesforce.Unknown PayFrequency {
+    apiName = "PayGroup.PayFrequency"
+    inlineHelpText = "The pay frequency for which the work is calculated."
+  }
+}

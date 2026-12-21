@@ -1,0 +1,177 @@
+type salesforce.ProductTransfer {
+  salesforce.LongTextArea Description {
+    apiName = "ProductTransfer.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Lookup DestinationLocationId {
+    apiName = "ProductTransfer.DestinationLocationId"
+    label = "Destination Location ID"
+    relationshipName = "DestinationLocation"
+  }
+  salesforce.DateTime ExpectedPickupDate {
+    apiName = "ProductTransfer.ExpectedPickupDate"
+    label = "Expected Pickup Date"
+  }
+  salesforce.Checkbox IsReceived {
+    apiName = "ProductTransfer.IsReceived"
+    label = "Received"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsSent {
+    apiName = "ProductTransfer.IsSent"
+    label = "Sent"
+    defaultValue = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductTransfer.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "ProductTransfer.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Picklist Product2TransferRecordMode {
+    apiName = "ProductTransfer.Product2TransferRecordMode"
+    label = "Transfer Record Mode"
+    restricted = true
+  }
+  salesforce.Lookup ProductRequestId {
+    apiName = "ProductTransfer.ProductRequestId"
+    label = "Product Request ID"
+    relationshipName = "ProductRequest"
+  }
+  salesforce.Lookup ProductRequestLineItemId {
+    apiName = "ProductTransfer.ProductRequestLineItemId"
+    label = "Product Request Line Item ID"
+    relationshipName = "ProductRequestLineItem"
+  }
+  salesforce.Number QuantityReceived {
+    apiName = "ProductTransfer.QuantityReceived"
+    label = "Quantity Received"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number QuantitySent {
+    apiName = "ProductTransfer.QuantitySent"
+    label = "Quantity Sent"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist QuantityUnitOfMeasure {
+    apiName = "ProductTransfer.QuantityUnitOfMeasure"
+    label = "Quantity Unit Of Measure"
+    restricted = false
+  }
+  salesforce.Lookup ReceivedById {
+    apiName = "ProductTransfer.ReceivedById"
+    label = "Received by ID"
+    relationshipName = "ReceivedBy"
+  }
+  salesforce.Lookup ReturnOrderId {
+    apiName = "ProductTransfer.ReturnOrderId"
+    label = "Return Order ID"
+    relationshipName = "ReturnOrder"
+  }
+  salesforce.Lookup ReturnOrderLineItemId {
+    apiName = "ProductTransfer.ReturnOrderLineItemId"
+    label = "Return Order Line Item ID"
+    relationshipName = "ReturnOrderLineItem"
+  }
+  salesforce.DateTime ShipmentExpectedDeliveryDate {
+    apiName = "ProductTransfer.ShipmentExpectedDeliveryDate"
+    label = "Shipment Expected Delivery Date"
+  }
+  salesforce.Lookup ShipmentId {
+    apiName = "ProductTransfer.ShipmentId"
+    label = "Shipment ID"
+    relationshipName = "Shipment"
+  }
+  salesforce.Picklist ShipmentStatus {
+    apiName = "ProductTransfer.ShipmentStatus"
+    label = "Shipment Status"
+    restricted = false
+  }
+  salesforce.Text ShipmentTrackingNumber {
+    apiName = "ProductTransfer.ShipmentTrackingNumber"
+    label = "Shipment Tracking Number"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Url ShipmentTrackingUrl {
+    apiName = "ProductTransfer.ShipmentTrackingUrl"
+    label = "Shipment Tracking URL"
+  }
+  salesforce.Lookup SourceLocationId {
+    apiName = "ProductTransfer.SourceLocationId"
+    label = "Source Location ID"
+    relationshipName = "SourceLocation"
+  }
+  salesforce.Lookup SourceProductItemId {
+    apiName = "ProductTransfer.SourceProductItemId"
+    inlineHelpText = "For better search results, enter as many details as possible. For example, instead of searching for \"cable\", search for \"cable coaxial\", or enter part of a product code."
+    label = "Source Product Item ID"
+    relationshipName = "SourceProductItem"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductTransfer.Status"
+    label = "Status"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "ProductTransfer.Id"
+    label = "Product Transfer ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductTransfer.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductTransferNumber {
+    apiName = "ProductTransfer.ProductTransferNumber"
+    label = "Product Transfer Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductTransfer.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductTransfer.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductTransfer.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductTransfer.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductTransfer.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsProduct2Serialized {
+    apiName = "ProductTransfer.IsProduct2Serialized"
+    label = "Serialized"
+    defaultValue = false
+  }
+}

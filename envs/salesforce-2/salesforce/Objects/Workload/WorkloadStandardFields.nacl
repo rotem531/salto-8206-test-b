@@ -1,0 +1,135 @@
+type salesforce.Workload {
+  salesforce.TextArea Description {
+    apiName = "Workload.Description"
+    label = "Description"
+  }
+  salesforce.DateTime EndDateTime {
+    apiName = "Workload.EndDateTime"
+    label = "Workload End Date Time"
+    _required = true
+  }
+  salesforce.Text Name {
+    apiName = "Workload.Name"
+    label = "Name"
+    _required = true
+    length = 200
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Workload.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.DateTime StartDateTime {
+    apiName = "Workload.StartDateTime"
+    label = "Workload Start Date Time"
+    _required = true
+  }
+  salesforce.Unknown Status {
+    apiName = "Workload.Status"
+  }
+  salesforce.Picklist WorkloadType {
+    apiName = "Workload.WorkloadType"
+    label = "Workload Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "Workload.Id"
+    label = "Workload ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Workload.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Workload.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Workload.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Workload.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Workload.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Workload.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsOmni {
+    apiName = "Workload.IsOmni"
+    label = "Is Omni"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsOutlierDetectionEnabled {
+    apiName = "Workload.IsOutlierDetectionEnabled"
+    label = "Is Outlier Detection Enabled"
+    defaultValue = false
+  }
+  salesforce.Number VolumeOutlierSensitivity {
+    apiName = "Workload.VolumeOutlierSensitivity"
+    label = "Volume Outlier Sensitivity"
+    scale = 1
+    precision = 9
+    unique = false
+  }
+  salesforce.Number NumberOfVolumeOutliers {
+    apiName = "Workload.NumberOfVolumeOutliers"
+    label = "Number Of Volume Outliers"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MaxPercentageOfVolumeOutliers {
+    apiName = "Workload.MaxPercentageOfVolumeOutliers"
+    label = "Max Percentage Of Volume Outliers"
+    scale = 1
+    precision = 9
+    unique = false
+  }
+  salesforce.Number AhtOutlierSensitivity {
+    apiName = "Workload.AhtOutlierSensitivity"
+    label = "Aht Outlier Sensitivity"
+    scale = 1
+    precision = 9
+    unique = false
+  }
+  salesforce.Number NumberOfAhtOutliers {
+    apiName = "Workload.NumberOfAhtOutliers"
+    label = "Number Aht Of Outliers"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Number MaxPercentageOfAhtOutliers {
+    apiName = "Workload.MaxPercentageOfAhtOutliers"
+    label = "Max Percentage Of Aht Outliers"
+    scale = 1
+    precision = 9
+    unique = false
+  }
+  salesforce.Picklist TimeZone {
+    apiName = "Workload.TimeZone"
+    label = "Time Zone"
+    restricted = true
+  }
+}

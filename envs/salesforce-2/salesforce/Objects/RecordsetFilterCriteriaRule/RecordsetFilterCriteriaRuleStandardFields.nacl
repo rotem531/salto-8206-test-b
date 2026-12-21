@@ -1,0 +1,123 @@
+type salesforce.RecordsetFilterCriteriaRule {
+  salesforce.Picklist CriteriaField {
+    apiName = "RecordsetFilterCriteriaRule.CriteriaField"
+    label = "Criteria Field"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text FirstOccurrence {
+    apiName = "RecordsetFilterCriteriaRule.FirstOccurrence"
+    inlineHelpText = "Set the start value. To determine if the rule is true, this value is compared to the Usage Field value."
+    label = "First Occurrence"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Frequency {
+    apiName = "RecordsetFilterCriteriaRule.Frequency"
+    inlineHelpText = "Set the frequency of maintenance. For example if this field is “1000”, this will schedule at every 1000 increments. This can either be a positive value for an incrementing Usage Field, or a negative value for a decreasing Usage Field."
+    label = "Frequency"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Index {
+    apiName = "RecordsetFilterCriteriaRule.Index"
+    inlineHelpText = "Index in the Recordset Filter Criteria Rule"
+    label = "Index"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Text LastOccurrence {
+    apiName = "RecordsetFilterCriteriaRule.LastOccurrence"
+    label = "Last Occurrence"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist NextOccurrenceField {
+    apiName = "RecordsetFilterCriteriaRule.NextOccurrenceField"
+    inlineHelpText = "This field’s value is compared to the Usage Field to determine if the rule is true."
+    label = "Next Occurrence Field"
+    restricted = true
+  }
+  salesforce.Picklist Operator {
+    apiName = "RecordsetFilterCriteriaRule.Operator"
+    label = "Operator"
+    _required = true
+    restricted = true
+  }
+  salesforce.MasterDetail RecordsetFilterCriteriaId {
+    apiName = "RecordsetFilterCriteriaRule.RecordsetFilterCriteriaId"
+    label = "Recordset Filter Criteria ID"
+    _required = true
+    relationshipName = "RecordsetFilterCriteria"
+  }
+  salesforce.Picklist Type {
+    apiName = "RecordsetFilterCriteriaRule.Type"
+    label = "Recordset Filter Criteria Type"
+    restricted = true
+  }
+  salesforce.Picklist UsageRateField {
+    apiName = "RecordsetFilterCriteriaRule.UsageRateField"
+    inlineHelpText = "This field stores the daily usage rate of the asset. The unit for the usage rate must be per day."
+    label = "Usage Rate Field"
+    restricted = true
+  }
+  salesforce.Picklist UsageRateUnit {
+    apiName = "RecordsetFilterCriteriaRule.UsageRateUnit"
+    inlineHelpText = "This enum value that define different options for Usage Rate Field."
+    label = "Usage Rate Unit"
+    restricted = true
+  }
+  salesforce.LongTextArea Value {
+    apiName = "RecordsetFilterCriteriaRule.Value"
+    label = "Value"
+    length = 256
+  }
+  serviceid Id {
+    apiName = "RecordsetFilterCriteriaRule.Id"
+    label = "Recordset Filter Criteria Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "RecordsetFilterCriteriaRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber RecordsetFilterCriteriaRuleNumber {
+    apiName = "RecordsetFilterCriteriaRule.RecordsetFilterCriteriaRuleNumber"
+    label = "Recordset Filter Criteria Rule Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "RecordsetFilterCriteriaRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "RecordsetFilterCriteriaRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "RecordsetFilterCriteriaRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "RecordsetFilterCriteriaRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "RecordsetFilterCriteriaRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

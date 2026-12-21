@@ -1,0 +1,104 @@
+type salesforce.WorkPlanSelectionRule {
+  salesforce.Lookup AccountId {
+    apiName = "WorkPlanSelectionRule.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Lookup AssetId {
+    apiName = "WorkPlanSelectionRule.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.Text Description {
+    apiName = "WorkPlanSelectionRule.Description"
+    label = "Description"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "WorkPlanSelectionRule.IsActive"
+    label = "Active"
+  }
+  salesforce.Lookup LocationId {
+    apiName = "WorkPlanSelectionRule.LocationId"
+    label = "Location ID"
+    relationshipName = "Location"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "WorkPlanSelectionRule.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "WorkPlanSelectionRule.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Lookup ServiceContractId {
+    apiName = "WorkPlanSelectionRule.ServiceContractId"
+    label = "Service Contract ID"
+    relationshipName = "ServiceContract"
+  }
+  salesforce.Lookup ServiceTerritoryId {
+    apiName = "WorkPlanSelectionRule.ServiceTerritoryId"
+    label = "Territory ID"
+    relationshipName = "ServiceTerritory"
+  }
+  salesforce.Lookup WorkPlanTemplateId {
+    apiName = "WorkPlanSelectionRule.WorkPlanTemplateId"
+    label = "Work Plan Template ID"
+    _required = true
+    relationshipName = "WorkPlanTemplate"
+  }
+  salesforce.Lookup WorkTypeId {
+    apiName = "WorkPlanSelectionRule.WorkTypeId"
+    label = "Work Type ID"
+    relationshipName = "WorkType"
+  }
+  serviceid Id {
+    apiName = "WorkPlanSelectionRule.Id"
+    label = "Work Plan Selection Rule ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WorkPlanSelectionRule.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber WorkPlanSelectionRuleNumber {
+    apiName = "WorkPlanSelectionRule.WorkPlanSelectionRuleNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WorkPlanSelectionRule.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WorkPlanSelectionRule.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WorkPlanSelectionRule.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WorkPlanSelectionRule.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WorkPlanSelectionRule.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

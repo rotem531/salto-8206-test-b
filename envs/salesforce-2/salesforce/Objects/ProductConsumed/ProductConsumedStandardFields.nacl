@@ -1,0 +1,137 @@
+type salesforce.ProductConsumed {
+  salesforce.LongTextArea Description {
+    apiName = "ProductConsumed.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Percent Discount {
+    apiName = "ProductConsumed.Discount"
+    label = "Discount"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Checkbox IsConsumed {
+    apiName = "ProductConsumed.IsConsumed"
+    label = "Consumed"
+    defaultValue = false
+  }
+  salesforce.Currency ListPrice {
+    apiName = "ProductConsumed.ListPrice"
+    label = "List Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Lookup PricebookEntryId {
+    apiName = "ProductConsumed.PricebookEntryId"
+    label = "Price Book Entry ID"
+    relationshipName = "PricebookEntry"
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "ProductConsumed.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.Lookup ProductItemId {
+    apiName = "ProductConsumed.ProductItemId"
+    label = "Product Item ID"
+    relationshipName = "ProductItem"
+  }
+  salesforce.Number QuantityConsumed {
+    apiName = "ProductConsumed.QuantityConsumed"
+    label = "Quantity Consumed"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist QuantityUnitOfMeasure {
+    apiName = "ProductConsumed.QuantityUnitOfMeasure"
+    label = "Quantity Unit Of Measure"
+    restricted = false
+  }
+  salesforce.Currency Subtotal {
+    apiName = "ProductConsumed.Subtotal"
+    label = "Subtotal"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency TotalPrice {
+    apiName = "ProductConsumed.TotalPrice"
+    label = "Total Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.Currency UnitPrice {
+    apiName = "ProductConsumed.UnitPrice"
+    label = "Unit Price"
+    scale = 2
+    precision = 18
+  }
+  salesforce.MasterDetail WorkOrderId {
+    apiName = "ProductConsumed.WorkOrderId"
+    label = "Work Order ID"
+    _required = true
+    relationshipName = "WorkOrder"
+  }
+  salesforce.Lookup WorkOrderLineItemId {
+    apiName = "ProductConsumed.WorkOrderLineItemId"
+    label = "Work Order Line Item ID"
+    relationshipName = "WorkOrderLineItem"
+  }
+  serviceid Id {
+    apiName = "ProductConsumed.Id"
+    label = "Product Consumed ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductConsumed.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductConsumedNumber {
+    apiName = "ProductConsumed.ProductConsumedNumber"
+    label = "Product Consumed Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductConsumed.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductConsumed.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductConsumed.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductConsumed.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductConsumed.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text ProductName {
+    apiName = "ProductConsumed.ProductName"
+    label = "Product Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsProduct2Serialized {
+    apiName = "ProductConsumed.IsProduct2Serialized"
+    label = "Serialized"
+    defaultValue = false
+  }
+}

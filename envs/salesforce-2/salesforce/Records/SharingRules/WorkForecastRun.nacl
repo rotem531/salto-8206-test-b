@@ -1,0 +1,4 @@
+salesforce.SharingRules WorkForecastRun {
+  fullName = "WorkForecastRun"
+  _alias = "WorkForecastRun"
+}

@@ -1,0 +1,11 @@
+salesforce.Role asdx {
+  caseAccessLevel = "Edit"
+  contactAccessLevel = "Edit"
+  description = "agatacristy"
+  mayForecastManagerShare = false
+  name = "asdx"
+  opportunityAccessLevel = "Edit"
+  parentRole = salesforce.Role.instance.CEO
+  fullName = "asdx"
+  _alias = "asdx"
+}

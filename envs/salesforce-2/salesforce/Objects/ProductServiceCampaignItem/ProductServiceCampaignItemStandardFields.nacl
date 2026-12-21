@@ -1,0 +1,79 @@
+type salesforce.ProductServiceCampaignItem {
+  salesforce.Lookup AssetId {
+    apiName = "ProductServiceCampaignItem.AssetId"
+    label = "Asset ID"
+    relationshipName = "Asset"
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "ProductServiceCampaignItem.Product2Id"
+    label = "Product ID"
+    relationshipName = "Product2"
+  }
+  salesforce.MasterDetail ProductServiceCampaignId {
+    apiName = "ProductServiceCampaignItem.ProductServiceCampaignId"
+    label = "Product Service Campaign ID"
+    _required = true
+    relationshipName = "ProductServiceCampaign"
+  }
+  salesforce.Lookup SerializedProductId {
+    apiName = "ProductServiceCampaignItem.SerializedProductId"
+    label = "Serialized Product ID"
+    relationshipName = "SerializedProduct"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductServiceCampaignItem.Status"
+    label = "Status"
+    _required = true
+    restricted = false
+    valueSetName = salesforce.StandardValueSet.instance.WorkOrderStatus
+  }
+  salesforce.Picklist StatusCategory {
+    apiName = "ProductServiceCampaignItem.StatusCategory"
+    label = "Status Category"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductServiceCampaignItem.Id"
+    label = "Product Service Campaign Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductServiceCampaignItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductServiceCampaignItemNumber {
+    apiName = "ProductServiceCampaignItem.ProductServiceCampaignItemNumber"
+    label = "Product Service Campaign Item Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductServiceCampaignItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductServiceCampaignItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductServiceCampaignItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductServiceCampaignItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductServiceCampaignItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

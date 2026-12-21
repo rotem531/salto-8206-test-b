@@ -1,0 +1,76 @@
+type salesforce.ProductItemTransaction {
+  salesforce.LongTextArea Description {
+    apiName = "ProductItemTransaction.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.MasterDetail ProductItemId {
+    apiName = "ProductItemTransaction.ProductItemId"
+    label = "Product Item ID"
+    _required = true
+    relationshipName = "ProductItem"
+  }
+  salesforce.AutoNumber ProductItemTransactionNumber {
+    apiName = "ProductItemTransaction.ProductItemTransactionNumber"
+    label = "Product Item Transaction Number"
+    _hidden_value = true
+  }
+  salesforce.Number Quantity {
+    apiName = "ProductItemTransaction.Quantity"
+    label = "Quantity"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Lookup RelatedRecordId {
+    apiName = "ProductItemTransaction.RelatedRecordId"
+    label = "Related Record ID"
+    relationshipName = "RelatedRecord"
+  }
+  salesforce.Picklist TransactionType {
+    apiName = "ProductItemTransaction.TransactionType"
+    label = "Transaction Type"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductItemTransaction.Id"
+    label = "Product Item Transaction ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductItemTransaction.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductItemTransaction.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductItemTransaction.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductItemTransaction.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductItemTransaction.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductItemTransaction.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

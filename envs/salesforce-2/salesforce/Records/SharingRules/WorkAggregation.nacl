@@ -1,0 +1,4 @@
+salesforce.SharingRules WorkAggregation {
+  fullName = "WorkAggregation"
+  _alias = "WorkAggregation"
+}

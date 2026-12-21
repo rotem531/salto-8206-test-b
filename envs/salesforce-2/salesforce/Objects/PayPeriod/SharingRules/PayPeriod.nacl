@@ -1,0 +1,7 @@
+salesforce.SharingRules PayPeriod {
+  fullName = "PayPeriod"
+  _parent = [
+    salesforce.PayPeriod,
+  ]
+  _alias = "PayPeriod"
+}

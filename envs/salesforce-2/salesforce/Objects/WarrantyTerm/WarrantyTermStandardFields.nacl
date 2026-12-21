@@ -1,0 +1,172 @@
+type salesforce.WarrantyTerm {
+  salesforce.Text Code {
+    apiName = "WarrantyTerm.Code"
+    label = "Code"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.LongTextArea Description {
+    apiName = "WarrantyTerm.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Picklist EffectiveStartDate {
+    apiName = "WarrantyTerm.EffectiveStartDate"
+    label = "Effective Start Date"
+    _required = true
+    restricted = false
+  }
+  salesforce.Picklist ExchangeType {
+    apiName = "WarrantyTerm.ExchangeType"
+    label = "Exchange Type"
+    restricted = false
+  }
+  salesforce.LongTextArea Exclusions {
+    apiName = "WarrantyTerm.Exclusions"
+    label = "Exclusions"
+    length = 32000
+  }
+  salesforce.Percent ExpensesCovered {
+    apiName = "WarrantyTerm.ExpensesCovered"
+    label = "Expenses Covered"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Number ExpensesCoveredDuration {
+    apiName = "WarrantyTerm.ExpensesCoveredDuration"
+    label = "Expenses Covered Duration"
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.Picklist ExpensesCoveredUnitOfTime {
+    apiName = "WarrantyTerm.ExpensesCoveredUnitOfTime"
+    label = "Expenses Covered Unit of Time"
+    restricted = true
+  }
+  salesforce.Checkbox IsActive {
+    apiName = "WarrantyTerm.IsActive"
+    label = "Active"
+    defaultValue = false
+  }
+  salesforce.Checkbox IsTransferable {
+    apiName = "WarrantyTerm.IsTransferable"
+    label = "Transferable"
+    defaultValue = false
+  }
+  salesforce.Percent LaborCovered {
+    apiName = "WarrantyTerm.LaborCovered"
+    label = "Labor Covered"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Number LaborCoveredDuration {
+    apiName = "WarrantyTerm.LaborCoveredDuration"
+    label = "Labor Covered Duration"
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.Picklist LaborCoveredUnitOfTime {
+    apiName = "WarrantyTerm.LaborCoveredUnitOfTime"
+    label = "Labor Covered Unit of Time"
+    restricted = true
+  }
+  salesforce.Percent PartsCovered {
+    apiName = "WarrantyTerm.PartsCovered"
+    label = "Parts Covered"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Number PartsCoveredDuration {
+    apiName = "WarrantyTerm.PartsCoveredDuration"
+    label = "Parts Covered Duration"
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.Picklist PartsCoveredUnitOfTime {
+    apiName = "WarrantyTerm.PartsCoveredUnitOfTime"
+    label = "Parts Covered Unit of Time"
+    restricted = true
+  }
+  salesforce.Lookup Pricebook2Id {
+    apiName = "WarrantyTerm.Pricebook2Id"
+    label = "Price Book ID"
+    relationshipName = "Pricebook2"
+  }
+  salesforce.Number WarrantyDuration {
+    apiName = "WarrantyTerm.WarrantyDuration"
+    label = "Warranty Duration"
+    _required = true
+    scale = 0
+    precision = 4
+    unique = false
+  }
+  salesforce.Text WarrantyTermName {
+    apiName = "WarrantyTerm.WarrantyTermName"
+    label = "Warranty Term Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist WarrantyType {
+    apiName = "WarrantyTerm.WarrantyType"
+    label = "Warranty Type"
+    _required = true
+    restricted = false
+  }
+  salesforce.Picklist WarrantyUnitOfTime {
+    apiName = "WarrantyTerm.WarrantyUnitOfTime"
+    label = "Warranty Unit Of Time"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "WarrantyTerm.Id"
+    label = "Warranty Term ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "WarrantyTerm.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WarrantyTerm.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WarrantyTerm.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WarrantyTerm.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WarrantyTerm.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WarrantyTerm.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WarrantyTerm.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,68 @@
+type salesforce.ExpenseReport {
+  salesforce.LongTextArea Description {
+    apiName = "ExpenseReport.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Text Title {
+    apiName = "ExpenseReport.Title"
+    label = "Title"
+    length = 120
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Summary TotalExpenseAmount {
+    apiName = "ExpenseReport.TotalExpenseAmount"
+    label = "Total Expense Amount"
+  }
+  serviceid Id {
+    apiName = "ExpenseReport.Id"
+    label = "Expense Report ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ExpenseReport.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ExpenseReport.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ExpenseReportNumber {
+    apiName = "ExpenseReport.ExpenseReportNumber"
+    label = "Expense Report Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ExpenseReport.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ExpenseReport.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ExpenseReport.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ExpenseReport.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ExpenseReport.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

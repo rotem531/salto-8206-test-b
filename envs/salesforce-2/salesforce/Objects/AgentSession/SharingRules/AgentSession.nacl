@@ -1,0 +1,7 @@
+salesforce.SharingRules AgentSession {
+  fullName = "AgentSession"
+  _parent = [
+    salesforce.AgentSession,
+  ]
+  _alias = "AgentSession"
+}

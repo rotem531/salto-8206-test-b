@@ -1,0 +1,96 @@
+type salesforce.ProductItem {
+  salesforce.Lookup LocationId {
+    apiName = "ProductItem.LocationId"
+    label = "Location ID"
+    _required = true
+    relationshipName = "Location"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductItem.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup Product2Id {
+    apiName = "ProductItem.Product2Id"
+    label = "Product ID"
+    _required = true
+    relationshipName = "Product2"
+  }
+  salesforce.Number QuantityOnHand {
+    apiName = "ProductItem.QuantityOnHand"
+    label = "Quantity On Hand"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist QuantityUnitOfMeasure {
+    apiName = "ProductItem.QuantityUnitOfMeasure"
+    label = "Quantity Unit Of Measure"
+    restricted = false
+  }
+  salesforce.Text SerialNumber {
+    apiName = "ProductItem.SerialNumber"
+    label = "Serial Number"
+    length = 80
+    unique = false
+    caseSensitive = false
+  }
+  serviceid Id {
+    apiName = "ProductItem.Id"
+    label = "Product Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductItem.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductItemNumber {
+    apiName = "ProductItem.ProductItemNumber"
+    label = "Product Item Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductItem.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductItem.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductItem.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductItem.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductItem.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Text ProductName {
+    apiName = "ProductItem.ProductName"
+    label = "Product Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsProduct2Serialized {
+    apiName = "ProductItem.IsProduct2Serialized"
+    label = "Serialized"
+    defaultValue = false
+  }
+}

@@ -1,0 +1,72 @@
+type salesforce.ServiceCrewMember {
+  salesforce.DateTime EndDate {
+    apiName = "ServiceCrewMember.EndDate"
+    label = "End Date"
+  }
+  salesforce.Checkbox IsLeader {
+    apiName = "ServiceCrewMember.IsLeader"
+    label = "Leader"
+    defaultValue = false
+  }
+  salesforce.MasterDetail ServiceCrewId {
+    apiName = "ServiceCrewMember.ServiceCrewId"
+    label = "Service Crew ID"
+    _required = true
+    relationshipName = "ServiceCrew"
+  }
+  salesforce.Lookup ServiceResourceId {
+    apiName = "ServiceCrewMember.ServiceResourceId"
+    label = "Resource ID"
+    _required = true
+    relationshipName = "ServiceResource"
+  }
+  salesforce.DateTime StartDate {
+    apiName = "ServiceCrewMember.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "ServiceCrewMember.Id"
+    label = "Service Crew Member ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ServiceCrewMember.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ServiceCrewMemberNumber {
+    apiName = "ServiceCrewMember.ServiceCrewMemberNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ServiceCrewMember.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ServiceCrewMember.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ServiceCrewMember.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ServiceCrewMember.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ServiceCrewMember.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

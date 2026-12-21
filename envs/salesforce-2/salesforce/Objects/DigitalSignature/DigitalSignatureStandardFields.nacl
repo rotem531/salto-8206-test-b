@@ -1,0 +1,75 @@
+type salesforce.DigitalSignature {
+  salesforce.Picklist SignatureType {
+    apiName = "DigitalSignature.SignatureType"
+    label = "Type"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "DigitalSignature.Id"
+    label = "Digital Signature ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "DigitalSignature.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber DigitalSignatureNumber {
+    apiName = "DigitalSignature.DigitalSignatureNumber"
+    label = "Signature Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "DigitalSignature.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "DigitalSignature.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "DigitalSignature.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "DigitalSignature.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "DigitalSignature.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Lookup ParentId {
+    apiName = "DigitalSignature.ParentId"
+    label = "Parent Record ID"
+    _required = true
+    relationshipName = "Parent"
+  }
+  salesforce.Text SignedBy {
+    apiName = "DigitalSignature.SignedBy"
+    label = "Signed By"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text Place {
+    apiName = "DigitalSignature.Place"
+    label = "Place"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.DateTime SignedDate {
+    apiName = "DigitalSignature.SignedDate"
+    label = "Date"
+  }
+}

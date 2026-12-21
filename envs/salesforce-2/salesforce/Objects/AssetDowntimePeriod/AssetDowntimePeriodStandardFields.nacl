@@ -1,0 +1,78 @@
+type salesforce.AssetDowntimePeriod {
+  salesforce.MasterDetail AssetId {
+    apiName = "AssetDowntimePeriod.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "AssetDowntimePeriod.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Picklist DowntimeType {
+    apiName = "AssetDowntimePeriod.DowntimeType"
+    label = "Downtime Type"
+    restricted = true
+  }
+  salesforce.DateTime EndTime {
+    apiName = "AssetDowntimePeriod.EndTime"
+    label = "End Date"
+    _required = true
+  }
+  salesforce.Checkbox IsExcluded {
+    apiName = "AssetDowntimePeriod.IsExcluded"
+    inlineHelpText = "When the checkbox is ticked, this record is excluded from calculations of availability and reliability because it is outside the Uptime Record Start Date and Uptime Record End Date for the asset. Read only."
+    label = "Outside Uptime Calculation Period"
+    defaultValue = false
+  }
+  salesforce.DateTime StartTime {
+    apiName = "AssetDowntimePeriod.StartTime"
+    label = "Start Date"
+    _required = true
+  }
+  serviceid Id {
+    apiName = "AssetDowntimePeriod.Id"
+    label = "Asset Downtime Period ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssetDowntimePeriod.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber AssetDowntimePeriodNumber {
+    apiName = "AssetDowntimePeriod.AssetDowntimePeriodNumber"
+    label = "Asset Downtime Period Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssetDowntimePeriod.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssetDowntimePeriod.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssetDowntimePeriod.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssetDowntimePeriod.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssetDowntimePeriod.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

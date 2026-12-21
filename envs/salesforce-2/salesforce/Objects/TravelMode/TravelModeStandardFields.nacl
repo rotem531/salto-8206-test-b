@@ -1,0 +1,72 @@
+type salesforce.TravelMode {
+  salesforce.Checkbox CanUseTollRoads {
+    apiName = "TravelMode.CanUseTollRoads"
+    label = "Can Use Toll Roads"
+  }
+  salesforce.Checkbox IsTransportingHazmat {
+    apiName = "TravelMode.IsTransportingHazmat"
+    label = "Is Transporting Hazmat"
+  }
+  salesforce.Text Name {
+    apiName = "TravelMode.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Picklist TransportType {
+    apiName = "TravelMode.TransportType"
+    label = "Transport Type"
+    restricted = true
+  }
+  salesforce.Unknown TravelTimeScalingFactor {
+    apiName = "TravelMode.TravelTimeScalingFactor"
+    inlineHelpText = "Enter a value between 0.1 and 10 that represents a percentage of the regular travel time. Applies only if you're using the light truck or heavy truck travel modes. For example, a factor of 1.0 means 100% of the regular travel time (default), a factor of 1.2 means travel time is slower by 20%, and a factor of 0.9 means travel time is faster by 10%."
+  }
+  serviceid Id {
+    apiName = "TravelMode.Id"
+    label = "Travel Mode ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "TravelMode.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "TravelMode.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "TravelMode.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "TravelMode.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "TravelMode.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "TravelMode.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "TravelMode.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

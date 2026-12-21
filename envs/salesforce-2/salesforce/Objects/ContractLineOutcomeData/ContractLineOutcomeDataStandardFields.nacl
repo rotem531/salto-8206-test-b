@@ -1,0 +1,79 @@
+type salesforce.ContractLineOutcomeData {
+  salesforce.Number CalculatedValue {
+    apiName = "ContractLineOutcomeData.CalculatedValue"
+    label = "Calculated Value"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.DateTime CaptureDate {
+    apiName = "ContractLineOutcomeData.CaptureDate"
+    label = "Capture Date"
+    _required = true
+  }
+  salesforce.MasterDetail ContractLineOutcomeId {
+    apiName = "ContractLineOutcomeData.ContractLineOutcomeId"
+    label = "Contract Line Outcome ID"
+    _required = true
+    relationshipName = "ContractLineOutcome"
+  }
+  salesforce.Text KeyPerformanceIndicator {
+    apiName = "ContractLineOutcomeData.KeyPerformanceIndicator"
+    inlineHelpText = "The property on the asset used as Key Performance Indicator."
+    label = "Key Performance Indicator"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number Value {
+    apiName = "ContractLineOutcomeData.Value"
+    label = "Value"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  serviceid Id {
+    apiName = "ContractLineOutcomeData.Id"
+    label = "Contract Line Outcome Data ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ContractLineOutcomeData.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ContractLineOutcomeData.Name"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ContractLineOutcomeData.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ContractLineOutcomeData.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ContractLineOutcomeData.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ContractLineOutcomeData.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ContractLineOutcomeData.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

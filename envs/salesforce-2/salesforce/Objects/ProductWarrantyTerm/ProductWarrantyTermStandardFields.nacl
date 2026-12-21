@@ -1,0 +1,63 @@
+type salesforce.ProductWarrantyTerm {
+  salesforce.Picklist CoveredProductFamily {
+    apiName = "ProductWarrantyTerm.CoveredProductFamily"
+    label = "Covered Product Family"
+    restricted = false
+    valueSetName = salesforce.StandardValueSet.instance.Product2Family
+  }
+  salesforce.Lookup CoveredProductId {
+    apiName = "ProductWarrantyTerm.CoveredProductId"
+    label = "Product ID"
+    relationshipName = "CoveredProduct"
+  }
+  salesforce.MasterDetail WarrantyTermId {
+    apiName = "ProductWarrantyTerm.WarrantyTermId"
+    label = "Warranty Term ID"
+    _required = true
+    relationshipName = "WarrantyTerm"
+  }
+  serviceid Id {
+    apiName = "ProductWarrantyTerm.Id"
+    label = "Product Warranty Term ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductWarrantyTerm.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductWarrantyTermNumber {
+    apiName = "ProductWarrantyTerm.ProductWarrantyTermNumber"
+    label = "Product Warranty Term Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductWarrantyTerm.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductWarrantyTerm.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductWarrantyTerm.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductWarrantyTerm.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductWarrantyTerm.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

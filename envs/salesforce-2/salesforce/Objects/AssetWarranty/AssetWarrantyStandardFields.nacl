@@ -1,0 +1,121 @@
+type salesforce.AssetWarranty {
+  salesforce.MasterDetail AssetId {
+    apiName = "AssetWarranty.AssetId"
+    label = "Asset ID"
+    _required = true
+    relationshipName = "Asset"
+  }
+  salesforce.Date EndDate {
+    apiName = "AssetWarranty.EndDate"
+    label = "End Date"
+  }
+  salesforce.Picklist ExchangeType {
+    apiName = "AssetWarranty.ExchangeType"
+    label = "Exchange Type"
+    restricted = false
+  }
+  salesforce.LongTextArea Exclusions {
+    apiName = "AssetWarranty.Exclusions"
+    label = "Exclusions"
+    length = 32000
+  }
+  salesforce.Percent ExpensesCovered {
+    apiName = "AssetWarranty.ExpensesCovered"
+    label = "Expenses Covered"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Date ExpensesCoveredEndDate {
+    apiName = "AssetWarranty.ExpensesCoveredEndDate"
+    label = "Expenses Covered End Date"
+  }
+  salesforce.Checkbox IsTransferable {
+    apiName = "AssetWarranty.IsTransferable"
+    label = "Transferable"
+    defaultValue = false
+  }
+  salesforce.Percent LaborCovered {
+    apiName = "AssetWarranty.LaborCovered"
+    label = "Labor Covered"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Date LaborCoveredEndDate {
+    apiName = "AssetWarranty.LaborCoveredEndDate"
+    label = "Labor Covered End Date"
+  }
+  salesforce.Percent PartsCovered {
+    apiName = "AssetWarranty.PartsCovered"
+    label = "Parts Covered"
+    scale = 2
+    precision = 5
+  }
+  salesforce.Date PartsCoveredEndDate {
+    apiName = "AssetWarranty.PartsCoveredEndDate"
+    label = "Parts Covered End Date"
+  }
+  salesforce.Lookup Pricebook2Id {
+    apiName = "AssetWarranty.Pricebook2Id"
+    label = "Price Book ID"
+    relationshipName = "Pricebook2"
+  }
+  salesforce.Date StartDate {
+    apiName = "AssetWarranty.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Lookup WarrantyTermId {
+    apiName = "AssetWarranty.WarrantyTermId"
+    label = "Warranty Term ID"
+    relationshipName = "WarrantyTerm"
+  }
+  salesforce.Picklist WarrantyType {
+    apiName = "AssetWarranty.WarrantyType"
+    label = "Warranty Type"
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "AssetWarranty.Id"
+    label = "Asset Warranty ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "AssetWarranty.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber AssetWarrantyNumber {
+    apiName = "AssetWarranty.AssetWarrantyNumber"
+    label = "Asset Warranty Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "AssetWarranty.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "AssetWarranty.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "AssetWarranty.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "AssetWarranty.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "AssetWarranty.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

@@ -1,0 +1,120 @@
+type salesforce.Swarm {
+  salesforce.Picklist ChannelType {
+    apiName = "Swarm.ChannelType"
+    label = "Channel Type"
+  }
+  salesforce.Lookup CollaborationRoomId {
+    apiName = "Swarm.CollaborationRoomId"
+    label = "Collaboration Room ID"
+    relationshipName = "CollaborationRoom"
+  }
+  salesforce.Picklist CollaborationTool {
+    apiName = "Swarm.CollaborationTool"
+    label = "Collaboration Tool"
+    _required = true
+    restricted = true
+  }
+  salesforce.Url CollaborationUrl {
+    apiName = "Swarm.CollaborationUrl"
+    label = "Collaboration URL"
+  }
+  salesforce.DateTime EndedDateTime {
+    apiName = "Swarm.EndedDateTime"
+    label = "Ended Date Time"
+  }
+  salesforce.Lookup ExpertRoomId {
+    apiName = "Swarm.ExpertRoomId"
+  }
+  salesforce.LongTextArea HelpNeeded {
+    apiName = "Swarm.HelpNeeded"
+    label = "Swarm Description"
+    length = 32000
+  }
+  salesforce.Checkbox IsDedicatedChannel {
+    apiName = "Swarm.IsDedicatedChannel"
+    label = "Dedicated Channel"
+    defaultValue = false
+  }
+  salesforce.Text Name {
+    apiName = "Swarm.Name"
+    label = "Name"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "Swarm.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RelatedRecordId {
+    apiName = "Swarm.RelatedRecordId"
+    label = "RelatedRecord ID"
+    _required = true
+    relationshipName = "RelatedRecord"
+  }
+  salesforce.DateTime StartedDateTime {
+    apiName = "Swarm.StartedDateTime"
+    label = "Started Date Time"
+  }
+  salesforce.Picklist Status {
+    apiName = "Swarm.Status"
+    label = "Status"
+    _required = true
+    restricted = false
+  }
+  serviceid Id {
+    apiName = "Swarm.Id"
+    label = "Swarm ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "Swarm.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "Swarm.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "Swarm.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "Swarm.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "Swarm.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "Swarm.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist UsageType {
+    apiName = "Swarm.UsageType"
+    label = "Usage Type"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text MessageKey {
+    apiName = "Swarm.MessageKey"
+    label = "Message Timestamp"
+    length = 254
+    unique = false
+    caseSensitive = false
+  }
+}

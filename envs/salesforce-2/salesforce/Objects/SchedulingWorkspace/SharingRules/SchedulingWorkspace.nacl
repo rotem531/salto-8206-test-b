@@ -1,0 +1,7 @@
+salesforce.SharingRules SchedulingWorkspace {
+  fullName = "SchedulingWorkspace"
+  _parent = [
+    salesforce.SchedulingWorkspace,
+  ]
+  _alias = "SchedulingWorkspace"
+}

@@ -1,0 +1,80 @@
+type salesforce.ServiceResourceCapacity {
+  salesforce.Number CapacityInHours {
+    apiName = "ServiceResourceCapacity.CapacityInHours"
+    label = "Hours per Time Period"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number CapacityInWorkItems {
+    apiName = "ServiceResourceCapacity.CapacityInWorkItems"
+    label = "Work Items per Time Period"
+    scale = 0
+    precision = 9
+    unique = false
+  }
+  salesforce.Date EndDate {
+    apiName = "ServiceResourceCapacity.EndDate"
+    label = "End Date"
+  }
+  salesforce.MasterDetail ServiceResourceId {
+    apiName = "ServiceResourceCapacity.ServiceResourceId"
+    label = "Resource ID"
+    _required = true
+    relationshipName = "ServiceResource"
+  }
+  salesforce.Date StartDate {
+    apiName = "ServiceResourceCapacity.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Picklist TimePeriod {
+    apiName = "ServiceResourceCapacity.TimePeriod"
+    label = "Time Period"
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ServiceResourceCapacity.Id"
+    label = "Resource Capacity ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ServiceResourceCapacity.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber CapacityNumber {
+    apiName = "ServiceResourceCapacity.CapacityNumber"
+    label = "Resource Capacity Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ServiceResourceCapacity.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ServiceResourceCapacity.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ServiceResourceCapacity.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ServiceResourceCapacity.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ServiceResourceCapacity.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

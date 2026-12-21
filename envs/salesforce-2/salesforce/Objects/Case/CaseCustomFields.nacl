@@ -1,0 +1,264 @@
+type salesforce.Case {
+  salesforce.Picklist EngineeringReqNumber__c {
+    apiName = "Case.EngineeringReqNumber__c"
+    label = "Engineering Req Number"
+    trackTrending = false
+    valueSet = {
+      values = {
+        "237645@" = {
+          fullName = "237645"
+          default = false
+          label = "237645"
+        }
+        "253574@" = {
+          fullName = "253574"
+          default = false
+          label = "253574"
+        }
+        "265794@" = {
+          fullName = "265794"
+          default = false
+          label = "265794"
+        }
+        "347209@" = {
+          fullName = "347209"
+          default = false
+          label = "347209"
+        }
+        "354982@" = {
+          fullName = "354982"
+          default = false
+          label = "354982"
+        }
+        "365782@" = {
+          fullName = "365782"
+          default = false
+          label = "365782"
+        }
+        "435143@" = {
+          fullName = "435143"
+          default = false
+          label = "435143"
+        }
+        "456345@" = {
+          fullName = "456345"
+          default = false
+          label = "456345"
+        }
+        "526714@" = {
+          fullName = "526714"
+          default = false
+          label = "526714"
+        }
+        "572546@" = {
+          fullName = "572546"
+          default = false
+          label = "572546"
+        }
+        "636265@" = {
+          fullName = "636265"
+          default = false
+          label = "636265"
+        }
+        "651375@" = {
+          fullName = "651375"
+          default = false
+          label = "651375"
+        }
+        "653780@" = {
+          fullName = "653780"
+          default = false
+          label = "653780"
+        }
+        "654623@" = {
+          fullName = "654623"
+          default = false
+          label = "654623"
+        }
+        "658733@" = {
+          fullName = "658733"
+          default = false
+          label = "658733"
+        }
+        "736734@" = {
+          fullName = "736734"
+          default = false
+          label = "736734"
+        }
+        "765876@" = {
+          fullName = "765876"
+          default = false
+          label = "765876"
+        }
+        "767145@" = {
+          fullName = "767145"
+          default = false
+          label = "767145"
+        }
+        "784532@" = {
+          fullName = "784532"
+          default = false
+          label = "784532"
+        }
+        "835735@" = {
+          fullName = "835735"
+          default = false
+          label = "835735"
+        }
+        "868314@" = {
+          fullName = "868314"
+          default = false
+          label = "868314"
+        }
+        "965884@" = {
+          fullName = "965884"
+          default = false
+          label = "965884"
+        }
+      }
+      order = [
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.237645@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.253574@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.265794@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.347209@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.354982@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.365782@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.435143@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.456345@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.526714@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.572546@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.636265@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.651375@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.653780@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.654623@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.658733@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.736734@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.765876@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.767145@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.784532@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.835735@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.868314@,
+        salesforce.Case.field.EngineeringReqNumber__c.valueSet.values.965884@,
+      ]
+    }
+    sorted = false
+    restricted = false
+  }
+  salesforce.Picklist PotentialLiability__c {
+    apiName = "Case.PotentialLiability__c"
+    label = "Potential Liability"
+    trackTrending = false
+    valueSet = {
+      values = {
+        No = {
+          fullName = "No"
+          default = false
+          label = "No"
+        }
+        Yes = {
+          fullName = "Yes"
+          default = false
+          label = "Yes"
+        }
+      }
+      order = [
+        salesforce.Case.field.PotentialLiability__c.valueSet.values.No,
+        salesforce.Case.field.PotentialLiability__c.valueSet.values.Yes,
+      ]
+    }
+    sorted = false
+    restricted = false
+  }
+  salesforce.Picklist Product__c {
+    apiName = "Case.Product__c"
+    label = "Product"
+    trackTrending = false
+    valueSet = {
+      values = {
+        GC1040 = {
+          fullName = "GC1040"
+          default = false
+          label = "GC1040"
+        }
+        GC1060 = {
+          fullName = "GC1060"
+          default = false
+          label = "GC1060"
+        }
+        GC3020 = {
+          fullName = "GC3020"
+          default = false
+          label = "GC3020"
+        }
+        GC3040 = {
+          fullName = "GC3040"
+          default = false
+          label = "GC3040"
+        }
+        GC3060 = {
+          fullName = "GC3060"
+          default = false
+          label = "GC3060"
+        }
+        GC5020 = {
+          fullName = "GC5020"
+          default = false
+          label = "GC5020"
+        }
+        GC5040 = {
+          fullName = "GC5040"
+          default = false
+          label = "GC5040"
+        }
+        GC5060 = {
+          fullName = "GC5060"
+          default = false
+          label = "GC5060"
+        }
+        GC1020 = {
+          fullName = "GC1020"
+          default = false
+          label = "GC1020"
+        }
+      }
+      order = [
+        salesforce.Case.field.Product__c.valueSet.values.GC1040,
+        salesforce.Case.field.Product__c.valueSet.values.GC1060,
+        salesforce.Case.field.Product__c.valueSet.values.GC3020,
+        salesforce.Case.field.Product__c.valueSet.values.GC3040,
+        salesforce.Case.field.Product__c.valueSet.values.GC3060,
+        salesforce.Case.field.Product__c.valueSet.values.GC5020,
+        salesforce.Case.field.Product__c.valueSet.values.GC5040,
+        salesforce.Case.field.Product__c.valueSet.values.GC5060,
+        salesforce.Case.field.Product__c.valueSet.values.GC1020,
+      ]
+    }
+    sorted = false
+    restricted = false
+  }
+  salesforce.Picklist SLAViolation__c {
+    apiName = "Case.SLAViolation__c"
+    label = "SLA Violation"
+    trackTrending = false
+    valueSet = {
+      values = {
+        No = {
+          fullName = "No"
+          default = false
+          label = "No"
+        }
+        Yes = {
+          fullName = "Yes"
+          default = false
+          label = "Yes"
+        }
+      }
+      order = [
+        salesforce.Case.field.SLAViolation__c.valueSet.values.No,
+        salesforce.Case.field.SLAViolation__c.valueSet.values.Yes,
+      ]
+    }
+    sorted = false
+    restricted = false
+  }
+}

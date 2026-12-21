@@ -1,0 +1,85 @@
+type salesforce.SwarmMember {
+  salesforce.DateTime AssignedDateTime {
+    apiName = "SwarmMember.AssignedDateTime"
+    label = "Assigned Date Time"
+  }
+  salesforce.DateTime CompletedDateTime {
+    apiName = "SwarmMember.CompletedDateTime"
+    label = "Completed Date Time"
+  }
+  salesforce.LongTextArea HelpNeeded {
+    apiName = "SwarmMember.HelpNeeded"
+    label = "Swarm Description"
+    length = 32000
+  }
+  salesforce.Text Name {
+    apiName = "SwarmMember.Name"
+    label = "Details"
+    _required = true
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "SwarmMember.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup RelatedRecordId {
+    apiName = "SwarmMember.RelatedRecordId"
+    label = "RelatedRecord ID"
+    _required = true
+    relationshipName = "RelatedRecord"
+  }
+  salesforce.Picklist Status {
+    apiName = "SwarmMember.Status"
+    label = "Status"
+    _required = true
+    restricted = false
+  }
+  salesforce.Lookup SwarmId {
+    apiName = "SwarmMember.SwarmId"
+    label = "Swarm ID"
+    relationshipName = "Swarm"
+  }
+  serviceid Id {
+    apiName = "SwarmMember.Id"
+    label = "Swarm Member ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "SwarmMember.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "SwarmMember.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "SwarmMember.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "SwarmMember.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "SwarmMember.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "SwarmMember.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

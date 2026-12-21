@@ -1,0 +1,91 @@
+salesforce.Layout SchedulingWorkspace_Scheduling_Workspace_Layout@bss {
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "General Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Required"
+              field = salesforce.SchedulingWorkspace.field.Name
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.SchedulingWorkspace.field.Description
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.SchedulingWorkspace.field.StartDate
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.SchedulingWorkspace.field.TimeHorizon
+            },
+            {
+              behavior = "Required"
+              field = salesforce.SchedulingWorkspace.field.Type
+            },
+          ]
+        },
+      ]
+      style = "OneColumn"
+    },
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "System Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.SchedulingWorkspace.field.CreatedById
+            },
+            {
+              behavior = "Edit"
+              field = salesforce.SchedulingWorkspace.field.OwnerId
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Readonly"
+              field = salesforce.SchedulingWorkspace.field.LastModifiedById
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "Name",
+        "ServiceTerritory",
+        "IsCollapsed",
+      ]
+      relatedList = "SchedulingWorkspaceTerritories"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "SchedulingWorkspace-Scheduling Workspace Layout"
+  _parent = [
+    salesforce.SchedulingWorkspace,
+  ]
+  _alias = "SchedulingWorkspace-Scheduling Workspace Layout"
+}

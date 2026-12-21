@@ -1,0 +1,108 @@
+type salesforce.ProductRequest {
+  salesforce.Lookup AccountId {
+    apiName = "ProductRequest.AccountId"
+    label = "Account ID"
+    relationshipName = "Account"
+  }
+  salesforce.Lookup CaseId {
+    apiName = "ProductRequest.CaseId"
+    label = "Case ID"
+    relationshipName = "Case"
+  }
+  salesforce.LongTextArea Description {
+    apiName = "ProductRequest.Description"
+    label = "Description"
+    length = 32000
+  }
+  salesforce.Lookup DestinationLocationId {
+    apiName = "ProductRequest.DestinationLocationId"
+    label = "Destination Location ID"
+    relationshipName = "DestinationLocation"
+  }
+  salesforce.DateTime NeedByDate {
+    apiName = "ProductRequest.NeedByDate"
+    label = "Need By Date"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ProductRequest.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Unknown ProcessType {
+    apiName = "ProductRequest.ProcessType"
+  }
+  salesforce.Address ShipToAddress {
+    apiName = "ProductRequest.ShipToAddress"
+    label = "Ship To Address"
+  }
+  salesforce.Picklist ShipmentType {
+    apiName = "ProductRequest.ShipmentType"
+    label = "Shipment Type"
+    restricted = false
+  }
+  salesforce.Lookup SourceLocationId {
+    apiName = "ProductRequest.SourceLocationId"
+    label = "Source Location ID"
+    relationshipName = "SourceLocation"
+  }
+  salesforce.Picklist Status {
+    apiName = "ProductRequest.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Lookup WorkOrderId {
+    apiName = "ProductRequest.WorkOrderId"
+    label = "Work Order ID"
+    relationshipName = "WorkOrder"
+  }
+  salesforce.Lookup WorkOrderLineItemId {
+    apiName = "ProductRequest.WorkOrderLineItemId"
+    label = "Work Order Line Item ID"
+    relationshipName = "WorkOrderLineItem"
+  }
+  serviceid Id {
+    apiName = "ProductRequest.Id"
+    label = "Product Request ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductRequest.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber ProductRequestNumber {
+    apiName = "ProductRequest.ProductRequestNumber"
+    label = "Product Request Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductRequest.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductRequest.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductRequest.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductRequest.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductRequest.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

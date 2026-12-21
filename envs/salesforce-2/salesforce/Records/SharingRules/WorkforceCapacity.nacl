@@ -1,0 +1,4 @@
+salesforce.SharingRules WorkforceCapacity {
+  fullName = "WorkforceCapacity"
+  _alias = "WorkforceCapacity"
+}

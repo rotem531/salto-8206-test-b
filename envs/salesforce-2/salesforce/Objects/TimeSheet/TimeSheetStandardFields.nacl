@@ -1,0 +1,88 @@
+type salesforce.TimeSheet {
+  salesforce.Date EndDate {
+    apiName = "TimeSheet.EndDate"
+    label = "Time Sheet End Date"
+    _required = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "TimeSheet.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Lookup ServiceResourceId {
+    apiName = "TimeSheet.ServiceResourceId"
+    label = "Resource ID"
+    relationshipName = "ServiceResource"
+  }
+  salesforce.Date StartDate {
+    apiName = "TimeSheet.StartDate"
+    label = "Time Sheet Start Date"
+    _required = true
+  }
+  salesforce.Picklist Status {
+    apiName = "TimeSheet.Status"
+    label = "Status"
+    restricted = false
+  }
+  salesforce.Summary TimeSheetEntryCount {
+    apiName = "TimeSheet.TimeSheetEntryCount"
+    label = "Time Sheet Entry Count"
+    precision = 9
+  }
+  salesforce.Summary TotalDurationInHours {
+    apiName = "TimeSheet.TotalDurationInHours"
+    label = "Total Duration (In Hours)"
+    scale = 2
+    precision = 18
+  }
+  serviceid Id {
+    apiName = "TimeSheet.Id"
+    label = "Time Sheet ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "TimeSheet.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber TimeSheetNumber {
+    apiName = "TimeSheet.TimeSheetNumber"
+    label = "Name"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "TimeSheet.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "TimeSheet.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "TimeSheet.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "TimeSheet.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "TimeSheet.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Summary TotalDurationInMinutes {
+    apiName = "TimeSheet.TotalDurationInMinutes"
+    label = "Total Duration (In Minutes)"
+    precision = 9
+  }
+}

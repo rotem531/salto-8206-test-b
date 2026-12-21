@@ -1,0 +1,176 @@
+type salesforce.WorkCapacityUsage {
+  serviceid Id {
+    apiName = "WorkCapacityUsage.Id"
+    label = "Work Capacity Usage ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "WorkCapacityUsage.OwnerId"
+    label = "Owner ID"
+    relationshipName = "Owner"
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "WorkCapacityUsage.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber WorkCapacityUsageNumber {
+    apiName = "WorkCapacityUsage.WorkCapacityUsageNumber"
+    label = "Usage Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "WorkCapacityUsage.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "WorkCapacityUsage.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "WorkCapacityUsage.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "WorkCapacityUsage.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "WorkCapacityUsage.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+  salesforce.Picklist SvcApptField {
+    apiName = "WorkCapacityUsage.SvcApptField"
+    label = "Service Appointment Field"
+    restricted = true
+  }
+  salesforce.Text SvcApptFieldValue {
+    apiName = "WorkCapacityUsage.SvcApptFieldValue"
+    label = "Field Value"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Date StartDate {
+    apiName = "WorkCapacityUsage.StartDate"
+    label = "Start Date"
+    _required = true
+  }
+  salesforce.Date EndDate {
+    apiName = "WorkCapacityUsage.EndDate"
+    label = "End Date"
+    _required = true
+  }
+  salesforce.Lookup ServiceTerritoryId {
+    apiName = "WorkCapacityUsage.ServiceTerritoryId"
+    label = "Territory ID"
+    relationshipName = "ServiceTerritory"
+  }
+  salesforce.Picklist LimitationUnits {
+    apiName = "WorkCapacityUsage.LimitationUnits"
+    label = "Limitation Units"
+    _required = true
+    restricted = true
+  }
+  salesforce.Number LimitationValue {
+    apiName = "WorkCapacityUsage.LimitationValue"
+    label = "Limitation (in hours)"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number TimeConsumedInMinutes {
+    apiName = "WorkCapacityUsage.TimeConsumedInMinutes"
+    label = "Time Consumed (in minutes)"
+    _required = true
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Picklist TimePeriod {
+    apiName = "WorkCapacityUsage.TimePeriod"
+    label = "Time Period"
+    _required = true
+    restricted = true
+  }
+  salesforce.Text WcuUniqueField1 {
+    apiName = "WorkCapacityUsage.WcuUniqueField1"
+    label = "WcuUniqueField1"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Text WcuUniqueField2 {
+    apiName = "WorkCapacityUsage.WcuUniqueField2"
+    label = "WcuUniqueField2"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number TimeConsumedInHours {
+    apiName = "WorkCapacityUsage.TimeConsumedInHours"
+    label = "Time Consumed (in hours)"
+    scale = 0
+    precision = 18
+    unique = false
+  }
+  salesforce.Number LimitationPercentage {
+    apiName = "WorkCapacityUsage.LimitationPercentage"
+    label = "Limitation (in percentage)"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number AvailCapacityHours {
+    apiName = "WorkCapacityUsage.AvailCapacityHours"
+    label = "Available Capacity (in hours)"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Text SvcApptFieldValDplyNm {
+    apiName = "WorkCapacityUsage.SvcApptFieldValDplyNm"
+    label = "Field Value Display Name"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Checkbox IsSvcTerrOnlyLimit {
+    apiName = "WorkCapacityUsage.IsSvcTerrOnlyLimit"
+    label = "Service Territory Limit"
+    defaultValue = false
+  }
+  salesforce.Text CapacityLimitRelaxation {
+    apiName = "WorkCapacityUsage.CapacityLimitRelaxation"
+    label = "Limit Override Policy"
+    length = 255
+    unique = false
+    caseSensitive = false
+  }
+  salesforce.Number ConsumptionToLimitRatio {
+    apiName = "WorkCapacityUsage.ConsumptionToLimitRatio"
+    label = "Consumption to Limit Ratio (%)"
+    scale = 2
+    precision = 18
+    unique = false
+  }
+  salesforce.Number OriginalLimit {
+    apiName = "WorkCapacityUsage.OriginalLimit"
+    label = "Original Limitation"
+    scale = 2
+    precision = 18
+    unique = false
+    inlineHelpText = "If the limit value changed after the work capacity usage was created, this is the original value."
+  }
+}

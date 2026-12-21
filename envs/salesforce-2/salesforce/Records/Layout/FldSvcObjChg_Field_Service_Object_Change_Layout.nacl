@@ -1,0 +1,97 @@
+salesforce.Layout FldSvcObjChg_Field_Service_Object_Change_Layout@bssss {
+  excludeButtons = [
+    "Submit",
+  ]
+  layoutSections = [
+    {
+      customLabel = false
+      detailHeading = true
+      editHeading = true
+      label = "Information"
+      layoutColumns = [
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = "Activity"
+            },
+            {
+              behavior = "Edit"
+              field = "ActivityTimeStamp"
+            },
+            {
+              behavior = "Edit"
+              field = "ServiceAppointmentId"
+            },
+            {
+              behavior = "Edit"
+              field = "OriginalSvcAppointment"
+            },
+            {
+              behavior = "Edit"
+              field = "UserId"
+            },
+            {
+              behavior = "Edit"
+              field = "CreatedById"
+            },
+            {
+              behavior = "Edit"
+              field = "LastModifiedById"
+            },
+          ]
+        },
+        {
+          layoutItems = [
+            {
+              behavior = "Edit"
+              field = "ActivityDetails"
+            },
+            {
+              behavior = "Edit"
+              field = "TimeZone"
+            },
+            {
+              behavior = "Edit"
+              field = "Transaction"
+            },
+            {
+              behavior = "Edit"
+              field = "IsPrimary"
+            },
+            {
+              behavior = "Edit"
+              field = "CreatedDate"
+            },
+            {
+              behavior = "Edit"
+              field = "LastModifiedDate"
+            },
+          ]
+        },
+      ]
+      style = "TwoColumnsLeftToRight"
+    },
+    {
+      customLabel = false
+      detailHeading = false
+      editHeading = false
+      label = "Custom Links"
+      style = "CustomLinks"
+    },
+  ]
+  relatedLists = [
+    {
+      fields = [
+        "FieldChangedName",
+        "FieldChangedValue",
+      ]
+      relatedList = "FldSvcObjChgDtls"
+    },
+  ]
+  showEmailCheckbox = false
+  showRunAssignmentRulesCheckbox = false
+  showSubmitAndAttachButton = false
+  fullName = "FldSvcObjChg-Field Service Object Change Layout"
+  _alias = "FldSvcObjChg-Field Service Object Change Layout"
+}

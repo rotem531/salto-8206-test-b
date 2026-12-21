@@ -1,0 +1,70 @@
+type salesforce.ProductTransferState {
+  salesforce.Picklist Action {
+    apiName = "ProductTransferState.Action"
+    label = "Action"
+    _required = true
+    restricted = true
+  }
+  salesforce.MasterDetail ProductTransferId {
+    apiName = "ProductTransferState.ProductTransferId"
+    label = "Product Transfer ID"
+    _required = true
+    relationshipName = "ProductTransfer"
+  }
+  salesforce.Lookup SerializedProductId {
+    apiName = "ProductTransferState.SerializedProductId"
+    label = "Serialized Product ID"
+    _required = true
+    relationshipName = "SerializedProduct"
+  }
+  salesforce.Picklist TransferState {
+    apiName = "ProductTransferState.TransferState"
+    label = "Transfer State"
+    _required = true
+    restricted = true
+  }
+  serviceid Id {
+    apiName = "ProductTransferState.Id"
+    label = "Product Transfer State Item ID"
+    queryable = true
+    _hidden_value = true
+  }
+  salesforce.Checkbox IsDeleted {
+    apiName = "ProductTransferState.IsDeleted"
+    label = "Deleted"
+    defaultValue = false
+    _hidden_value = true
+  }
+  salesforce.AutoNumber Name {
+    apiName = "ProductTransferState.Name"
+    label = "Product Transfer State Number"
+    _hidden_value = true
+  }
+  salesforce.DateTime CreatedDate {
+    apiName = "ProductTransferState.CreatedDate"
+    label = "Created Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup CreatedById {
+    apiName = "ProductTransferState.CreatedById"
+    label = "Created By ID"
+    relationshipName = "CreatedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime LastModifiedDate {
+    apiName = "ProductTransferState.LastModifiedDate"
+    label = "Last Modified Date"
+    _hidden_value = true
+  }
+  salesforce.Lookup LastModifiedById {
+    apiName = "ProductTransferState.LastModifiedById"
+    label = "Last Modified By ID"
+    relationshipName = "LastModifiedBy"
+    _hidden_value = true
+  }
+  salesforce.DateTime SystemModstamp {
+    apiName = "ProductTransferState.SystemModstamp"
+    label = "System Modstamp"
+    _hidden_value = true
+  }
+}

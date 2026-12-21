@@ -1,0 +1,50 @@
+type salesforce.ShiftSchedulingOperation {
+  salesforce.Picklist CurrentShiftsStatus {
+    apiName = "ShiftSchedulingOperation.CurrentShiftsStatus"
+  }
+  salesforce.Unknown JobEndTime {
+    apiName = "ShiftSchedulingOperation.JobEndTime"
+  }
+  salesforce.Unknown JobProfiles {
+    apiName = "ShiftSchedulingOperation.JobProfiles"
+  }
+  salesforce.Unknown JobStartTime {
+    apiName = "ShiftSchedulingOperation.JobStartTime"
+  }
+  salesforce.Lookup OwnerId {
+    apiName = "ShiftSchedulingOperation.OwnerId"
+  }
+  salesforce.Unknown SelectedAction {
+    apiName = "ShiftSchedulingOperation.SelectedAction"
+  }
+  salesforce.Unknown ServiceTerritories {
+    apiName = "ShiftSchedulingOperation.ServiceTerritories"
+  }
+  salesforce.Unknown ShiftsEndDateTime {
+    apiName = "ShiftSchedulingOperation.ShiftsEndDateTime"
+  }
+  salesforce.Unknown ShiftsStartDateTime {
+    apiName = "ShiftSchedulingOperation.ShiftsStartDateTime"
+  }
+  salesforce.Unknown Status {
+    apiName = "ShiftSchedulingOperation.Status"
+  }
+  salesforce.Unknown TotalShiftsExcluded {
+    apiName = "ShiftSchedulingOperation.TotalShiftsExcluded"
+  }
+  salesforce.Unknown TotalShiftsLeftUnassigned {
+    apiName = "ShiftSchedulingOperation.TotalShiftsLeftUnassigned"
+  }
+  salesforce.Unknown TotalShiftsProcessed {
+    apiName = "ShiftSchedulingOperation.TotalShiftsProcessed"
+  }
+  salesforce.Unknown TotalShiftsScheduled {
+    apiName = "ShiftSchedulingOperation.TotalShiftsScheduled"
+  }
+  salesforce.Unknown TotalShiftsToSchedule {
+    apiName = "ShiftSchedulingOperation.TotalShiftsToSchedule"
+  }
+  salesforce.Picklist UpdatedShiftsStatus {
+    apiName = "ShiftSchedulingOperation.UpdatedShiftsStatus"
+  }
+}
